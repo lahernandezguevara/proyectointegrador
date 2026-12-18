@@ -1,0 +1,324 @@
+{
+  "package": "AirGeoMX v8 - ejecución ligera",
+  "source_archive": "AirGeoMX_Entrega_Final_v8.zip",
+  "source_archive_sha256": "399820ddcd9de0e4566f34f68facac67fc6f8de3f43dd864b0431b39e53c8284",
+  "source_archive_bytes": 240063205,
+  "included_file_count": 77,
+  "excluded_categories": [
+    "ZIP de respaldos y versiones anteriores",
+    "wheelhouse y entornos virtuales",
+    "predicciones históricas masivas",
+    "paneles completos de entrenamiento y validación",
+    "experimentos y datos originales que no usa la interfaz"
+  ],
+  "files": {
+    "AirGeoMX_v8_ejecucion_ligera/ATRIBUCIONES_Y_LICENCIAS.md": {
+      "bytes": 1833,
+      "sha256": "0c8f9ce6920379bbb9d0307b36ca749bc9a56a7b2359ea5965b33eb0e9e65e61"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/AirGeoMX_Multisitio_Local_Ejecucion_v1/modelos.py": {
+      "bytes": 2445,
+      "sha256": "e2766ef196cb616072a32bcf1fbba7898b1de4f16c30467a314fa92e489bd55c"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/AirGeoMX_Multisitio_Local_Ejecucion_v1/protocolo/reglas_comparacion_v1.json": {
+      "bytes": 1410,
+      "sha256": "1db6eaa273852d483d93f64c014fdb5ab65ecc4914a57f3dca668b8f3c8b9737"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/AirGeoMX_Multisitio_Local_Ejecucion_v1/protocolo/reproducir_geometria.py": {
+      "bytes": 12134,
+      "sha256": "e6eece22fff509d9c5a7f8db5d0a40175befab06fb44b449c14be4571894e160"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/AirGeoMX_Viabilidad_Anual_2023_v1/resultados/malla_2km.csv": {
+      "bytes": 203784,
+      "sha256": "2a60000638b4383f96e99d68ba90af0036cad90c8a3cb3fd92ea10500d635669"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/README_EJECUCION.md": {
+      "bytes": 1721,
+      "sha256": "4431201f9acb30a5a0147a06de2d3624f7e11d7b1e04ebeacfe811562cf41de8"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/ZMVM_84_INEGI_2025.geojson": {
+      "bytes": 2734276,
+      "sha256": "41dcb1108ddf59df49e8ef21e2d03bf3fc5b20a108bb76f8842317f607bca728"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/app_zmvm/data.py": {
+      "bytes": 7809,
+      "sha256": "38f43db53a89bedcb184bcd2801fb8ab315f3f0f491f99c956a26459fadc693b"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/app_zmvm_anual/config/niveles_concentracion_rama_2023.json": {
+      "bytes": 959,
+      "sha256": "66894359633969276a671eeb47f161f550d7e714a92f184f449a6c22fa05ac2d"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/app_zmvm_anual/data.py": {
+      "bytes": 33622,
+      "sha256": "8d4f9f9e7d169315e58f33347f08806ac69459c62b167af4d4175ee4a366fd72"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/app_zmvm_anual/mediciones_2023.sqlite": {
+      "bytes": 12414976,
+      "sha256": "01b48b4e93a28e5b28418eeda1005c0b6aff66c46fb3acc0e2bedcc9c94416a3"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/app_zmvm_anual/rama_2023.py": {
+      "bytes": 48356,
+      "sha256": "909a6f66af626d574c775909baa83ca2da2b2db4b7720d9d07a99877ee1e7a15"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/app_zmvm_anual/requirements.txt": {
+      "bytes": 170,
+      "sha256": "0be8ee2d3d7e6fa8bfd60ef05b85e3e482aace84bdc14356904267491d541f97"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/app_zmvm_anual/server.py": {
+      "bytes": 9332,
+      "sha256": "b2e9d7eb1bec416fc54c603f7dbf416313d8e5e361fafd75d3b12a8f429d6764"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/app_zmvm_anual/static/app.js": {
+      "bytes": 89266,
+      "sha256": "841717f88e0c3d5af4c40bd7ba93ec521ca4a68de20b330297cc289feab77a2c"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/app_zmvm_anual/static/index.html": {
+      "bytes": 29059,
+      "sha256": "821e965b2ca47627f6359a86297746e6f027b9c9091d5c8bef52779794350861"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/app_zmvm_anual/static/style.css": {
+      "bytes": 33004,
+      "sha256": "f571fecd425251cc648dda2f9be1950a90abadff03f0384d4948869a89d376e3"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/desarrollo_modelo_particulas_2022_2023_2026-12-10/config/soporte_estaciones_externas_2023.json": {
+      "bytes": 4971,
+      "sha256": "2b7abd25959ea74bcf9cd638bf4163b1543c16f3f85a04d3de502c327eb60b66"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/desarrollo_modelo_particulas_2022_2023_2026-12-10/datos/estaciones_rama_incluidas.csv": {
+      "bytes": 18175,
+      "sha256": "94fa0d088a4601a1c5113cb5ecafad1747923fb3094995ddaf5ec970b77c4d4f"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/desarrollo_modelo_particulas_2022_2023_2026-12-10/datos/rama_2023_externo.csv": {
+      "bytes": 88952510,
+      "sha256": "42d9ee3048ea70c327421cffe67e000ab8663ca87bffba709876d87f235e6779"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/desarrollo_modelo_particulas_2022_2023_2026-12-10/graficas/mae_mensual_externo_2023_PM10.png": {
+      "bytes": 115740,
+      "sha256": "84ac7b95f69f1c8c7d799c6f9102b7ae3dded8f4dc6d89f6ec39e404105a076d"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/desarrollo_modelo_particulas_2022_2023_2026-12-10/graficas/mae_mensual_externo_2023_PM25.png": {
+      "bytes": 97778,
+      "sha256": "5704e6a2a777aa9d36982dbb3e32b1c8b3b5e5c471ec6f375b9d0741954100e9"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/desarrollo_modelo_particulas_2022_2023_2026-12-10/graficas/observado_estimado_externo_2023_PM10.png": {
+      "bytes": 105041,
+      "sha256": "61751391468f754a8fa8f0a82c16a5a3c0733867757dd6041480d7793e668904"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/desarrollo_modelo_particulas_2022_2023_2026-12-10/graficas/observado_estimado_externo_2023_PM25.png": {
+      "bytes": 122864,
+      "sha256": "362bb0c19462ffc31d890fbd2a8bc75771fc0cbb4dbec7dc25c5d930f06de5aa"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/desarrollo_modelo_particulas_2022_2023_2026-12-10/modelos/hashes_modelos_congelados.json": {
+      "bytes": 1238,
+      "sha256": "4b7ddd6ddd1450c82f44a5f0d5a6f5b8d88b2904eae28fb71dbbeb5806a46c6d"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/desarrollo_modelo_particulas_2022_2023_2026-12-10/modelos/modelo_seleccionado_PM10_2022_2023.joblib": {
+      "bytes": 5777,
+      "sha256": "091d947a48088cfe7d43fff410a31f05f6cd248523019cb8cc2f557f844928f6"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/desarrollo_modelo_particulas_2022_2023_2026-12-10/modelos/modelo_seleccionado_PM25_2022_2023.joblib": {
+      "bytes": 4901,
+      "sha256": "f0c9caf5f7f7073c873aad51c5434d3c483dbe3864a9d4511adb9a3797608bd1"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/cobertura_abstenciones_externas_2023.csv": {
+      "bytes": 356,
+      "sha256": "8d7d4ee983bc0792a6f48742223a0e78bc16c45ea7c853b6d6b8c6898761cf46"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/comparacion_AB_C_externa_2023.csv": {
+      "bytes": 861,
+      "sha256": "a9fbd355d3a13e70eb4f868bcc53bfd68970b037d9f94a581d185264a1c978b6"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/comparacion_AB_C_validacion_2022.csv": {
+      "bytes": 757,
+      "sha256": "e265f9004a6ed082bc32f80308076318dc1219d8922f779395b4d47050d335c3"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/metricas_externas_2023_concentraciones_altas.csv": {
+      "bytes": 1598,
+      "sha256": "75fcb8dfe4cfb8380e09a567495a999824a7a8fd95ab4368ec49c903a4782665"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/metricas_externas_2023_globales.csv": {
+      "bytes": 1615,
+      "sha256": "3df418ea8ce6e3a2f1aa1bfde025b53fcbcbebad9a113a6f49a221e1517ce0b2"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/metricas_externas_2023_por_estacion.csv": {
+      "bytes": 28036,
+      "sha256": "578bf8711224dc67fb4cb37209639d1f527bf658c85df961052e24b5b6cddc70"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/metricas_externas_2023_por_mes.csv": {
+      "bytes": 17988,
+      "sha256": "797ac03e630d2ad0af2294f72d006a5f3674a7a68426e36c0f9a955f2acf802a"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/metricas_validacion_2022_concentraciones_altas.csv": {
+      "bytes": 6449,
+      "sha256": "addda5f4cea066caddd38b95429c5f18e40b4e2520dc5acfbf8884e223b9ad23"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/metricas_validacion_2022_globales.csv": {
+      "bytes": 6514,
+      "sha256": "0ac5fec60ff304f1949e524992afd0890dbfa1c7af2fbc02e55f9d24929bdcad"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/metricas_validacion_2022_por_estacion.csv": {
+      "bytes": 48493,
+      "sha256": "7feb1a7a7734c4ab72491fbda8777f8ab0ffecb5edeb627b33d3bd4095fb4b45"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/metricas_validacion_2022_por_mes.csv": {
+      "bytes": 19526,
+      "sha256": "7eeb97397c3a248d4b67dbfb48c480bfc188a0335de6d9540cac35ae31699b3c"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/resumen_estimaciones_negativas_externas_2023.csv": {
+      "bytes": 488,
+      "sha256": "a8fed0dac0fd9fbd7147a1cde74fff3aef1f023cb2c8a8d0b490084157c651ee"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/seleccion_validacion_2022.json": {
+      "bytes": 2423,
+      "sha256": "2ddcd67c0dcfd1a225738cfc2882dd46a3a047bafff9d6954e80273c6a61e08d"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/desarrollo_modelo_particulas_2022_2023_2026-12-10/src/estimacion_experimental.py": {
+      "bytes": 6584,
+      "sha256": "d314b52cbc842519b413af46f5bdabbb60cd668cc5b02c08db7a1cd97244f8d4"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/diagnostico_red_anual_2023/configuracion_red.json": {
+      "bytes": 3499,
+      "sha256": "848c3b9b40f9c65f1d4a86a04b1d12066c334062c6d6c2f69add4e42d4d557a8"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/diagnostico_red_anual_2023/decisiones_estaciones.csv": {
+      "bytes": 43609,
+      "sha256": "f44606308192f9ccaa437c23d15bd68beb711abf4e91c65dcbb4b6b00c78d0a6"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/diagnostico_red_anual_2023/resumen.json": {
+      "bytes": 2854,
+      "sha256": "0f7fea16e35230785228d2de066e45f5f5d05b21c32edd4e412909181a41c1e1"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/diagnostico_red_anual_2023/soporte_punto_mes.csv": {
+      "bytes": 4249216,
+      "sha256": "3e0c28bd4a3f4009b8178317e8d8b940cd9ce39f94d4f82d3191107d44e45bcc"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/evaluacion_anual_o3_2023_v1/configuracion_fijada.json": {
+      "bytes": 10670,
+      "sha256": "44c3b3d654dded07702b834997c360e9073a1e7430f3f5256dbd5e08e19d0f27"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/evaluacion_anual_o3_2023_v1/evaluar.py": {
+      "bytes": 10150,
+      "sha256": "fca67cc59b72b3cf2c21434bee9a1b4957f2a73072340ebeda7a0e590d711974"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/evaluacion_anual_o3_2023_v1/resultados/cobertura_anual.csv": {
+      "bytes": 4216,
+      "sha256": "f527feeef7ba30ab997df8350e63aaf8e6dc0f5cc6af899ca77c8cb48cd99242"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/evaluacion_anual_o3_2023_v1/resultados/cobertura_mensual.csv": {
+      "bytes": 42555,
+      "sha256": "c1fe93864566b2860a2956320d4a5e90c36b343eb25b61385576defa6ae420bf"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/evaluacion_anual_o3_2023_v1/resultados/cobertura_periodos.csv": {
+      "bytes": 7992,
+      "sha256": "5e2a65316eeadd174da73cd38bfd74f89961dab191d606f63e252a883e52d838"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/evaluacion_anual_o3_2023_v1/resultados/metricas_anual.csv": {
+      "bytes": 6661,
+      "sha256": "b2b9d2bb8542d69fd1100c07b39abe002fd415520be5800c812eb7af7de86277"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/evaluacion_anual_o3_2023_v1/resultados/metricas_mensual.csv": {
+      "bytes": 72080,
+      "sha256": "7856dfc41f0c3263ac6f0a49a3a4c0f1d855b708affc41b323cd944460511447"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/evaluacion_anual_o3_2023_v1/resultados/metricas_periodos.csv": {
+      "bytes": 13084,
+      "sha256": "c4db4d7dbfad6f6a4a91dc934577483144f7a9da6eb9fa574aec2d37730d619a"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/evaluacion_anual_o3_2023_v1/resultados/resumen.json": {
+      "bytes": 9891,
+      "sha256": "03397135f914badf9ca76e3ee02530871e261d8da8fd2d3c15349c5b01e78120"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/evaluacion_espaciotemporal_viabilidad_2026-12-16_v1/resultados/soporte_por_estacion_2022.csv": {
+      "bytes": 1753,
+      "sha256": "ebac2e6c2c212ffa20834166dc64dce913c3f6880781ec8e8f3fc0b46a3e2b1b"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/evidencia_segundo_avance_2026-11-29/originales/CO/SINAICA_validado_244_CO_2023-07-01_07.json": {
+      "bytes": 22625,
+      "sha256": "87eb552ceb476557e6b3fe4288772887afe580c5ad0339cb605a7b4a96de2ccf"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/evidencia_segundo_avance_2026-11-29/originales/CO/SINAICA_validado_252_CO_2023-07-01_07.json": {
+      "bytes": 22726,
+      "sha256": "ee755fdc6301c0e037b9b8daec768433c1ab0fc9031146393135d3ee102dcaf5"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/evidencia_segundo_avance_2026-11-29/originales/CO/SINAICA_validado_256_CO_2023-07-01_07.json": {
+      "bytes": 22610,
+      "sha256": "6122c313d8e49e01b44b03337e8bd23a5fc232fe4945683df52dfa977b12ae40"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/evidencia_segundo_avance_2026-11-29/originales/CO/SINAICA_validado_258_CO_2023-07-01_07.json": {
+      "bytes": 22646,
+      "sha256": "3d48acea5a1a38f6ddcbe0eec763ecc07815fca1a2b53ddb70f07d43f6a6b79f"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/evidencia_segundo_avance_2026-11-29/originales/CO/SINAICA_validado_263_CO_2023-07-01_07.json": {
+      "bytes": 22764,
+      "sha256": "f5e3925de48ad231fad8f29b9dd31fa5738157a48dd4b491a39e6724bc6253b3"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/evidencia_segundo_avance_2026-11-29/originales/CO/SINAICA_validado_268_CO_2023-07-01_07.json": {
+      "bytes": 22436,
+      "sha256": "2aee55dd909de4250a6ccf62bfc098e3477057e6dd757b5579a0a8a629e2b6ab"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/evidencia_segundo_avance_2026-11-29/originales/NO2/SINAICA_validado_244_NO2_2023-07-01_07.json": {
+      "bytes": 23299,
+      "sha256": "232916e7fc8deafff66f0bc03742f9d0cb41a6ffbf3ed7741a3aae5dda50506b"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/evidencia_segundo_avance_2026-11-29/originales/NO2/SINAICA_validado_252_NO2_2023-07-01_07.json": {
+      "bytes": 23390,
+      "sha256": "02fea11a8773602b814646cf08b55a2ececf36e741e26ddb3ab87a3fe78218cc"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/evidencia_segundo_avance_2026-11-29/originales/NO2/SINAICA_validado_256_NO2_2023-07-01_07.json": {
+      "bytes": 23249,
+      "sha256": "2c0511459a7b6a59e653c029a00b6c51db7fdb3cdec492f484bbc57d7d43f173"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/evidencia_segundo_avance_2026-11-29/originales/NO2/SINAICA_validado_268_NO2_2023-07-01_07.json": {
+      "bytes": 23108,
+      "sha256": "4498fdcba3741d50fa921001b37754c86006f46a20598af47f3e481cf2ebe420"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/modelos/PM10_gas4_other_particle_train2022jan_oct19.joblib": {
+      "bytes": 1783,
+      "sha256": "221d1d52be33fca8887714e829894f1fe77884f6187788b361d0a623265a5bd4"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/modelos/PM10_gas4_train2022jan_oct19.joblib": {
+      "bytes": 1762,
+      "sha256": "b1cc8d153f0075ff3b6706583e642b4d5b4885792592d091cea35d2100e88cc4"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/modelos/PM25_gas4_other_particle_train2022jan_oct19.joblib": {
+      "bytes": 1784,
+      "sha256": "bbf2d5ad50a435210d0a0996b39e8974a05b8ade6b07a4b34e5af2de9f7f2cd7"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/modelos/PM25_gas4_train2022jan_oct19.joblib": {
+      "bytes": 1763,
+      "sha256": "c27f0907576ffeb7c68fab13460c93e5e3e962a0e5efdabdaef8920a30df328e"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/cobertura_hibrido_sin_meteo_2023.csv": {
+      "bytes": 550,
+      "sha256": "6fca2cd5fed97e05026ae9cf949a2d42070d76e5581c9320672373868be2f121"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/manifiesto_modelos_experimentales.json": {
+      "bytes": 2958,
+      "sha256": "b2a26e1a022def01a150bfacba31d8afb6e56ab5b55f34a5558616078ae1dae0"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/metricas_hibrido_sin_meteo_2022.csv": {
+      "bytes": 1986,
+      "sha256": "31e8ce53c1d0a405cc91b5208a0959b627dae0c99249d23dc3e629735432a84a"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/metricas_hibrido_sin_meteo_2023_una_vez.csv": {
+      "bytes": 1164,
+      "sha256": "a7e2aec53e6a94f7e259df64c9a9ad16974723dfd27e91c556efd5079330dded"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/seleccion_hibrido_sin_meteo_2022.json": {
+      "bytes": 4442,
+      "sha256": "9c341d744bb1169c1fecf145adb7072777195f1d4e886e5693cc242e7aa43dee"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/validacion_temporal_forward_2022.csv": {
+      "bytes": 3275,
+      "sha256": "305be5c6e14991c9f7acf4c00e9b6405fcf0e2a68b20b2507c216ff7242bf371"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/validacion_temporal_origen_movil_2022.csv": {
+      "bytes": 10507,
+      "sha256": "97295a679189f2df4073e1ac269fc6a6b80aec98adfce1755ac7f1bf2b0af709"
+    },
+    "AirGeoMX_v8_ejecucion_ligera/fuentes_conservadas/metadatos_sinaica.json": {
+      "bytes": 121070,
+      "sha256": "4f0cfc0516441addb5661230c4e7a0c099d5727069c5f4a559c17a452718fbcb"
+    }
+  }
+}

@@ -1,0 +1,167 @@
+[
+  {
+    "target": "PM2.5",
+    "selected_policy": "peer_IDW_gas4",
+    "selection_scope": "RAMA 2022 temporal_seen_station only",
+    "selection_rule": "method-specific admissible inputs; lowest MAE then RMSE on 2022 temporal validation; negative model outputs rejected without clipping",
+    "validation": {
+      "temporal_seen_station": {
+        "n": 12701,
+        "mae": 4.22946554972214,
+        "rmse": 5.635540996782846,
+        "r2": 0.6032772353225939,
+        "bias": 1.459113598857396
+      },
+      "spatial_same_period": {
+        "n": 11786,
+        "mae": 5.206947096607049,
+        "rmse": 7.8897613615636635,
+        "r2": 0.5843479468518983,
+        "bias": -1.2931506652435762
+      },
+      "spatiotemporal_holdout": {
+        "n": 4607,
+        "mae": 3.9871330395898243,
+        "rmse": 5.693118939718591,
+        "r2": 0.6284350099105557,
+        "bias": -0.049886978340895956
+      }
+    },
+    "rejected_negative_candidates": {
+      "temporal_seen_station": 9,
+      "spatial_same_period": 5,
+      "spatiotemporal_holdout": 3
+    },
+    "min_validation_rows_per_method_station": 500,
+    "method_admission_station_codes": {
+      "gas4_other_particle": [
+        "BJU",
+        "CAM",
+        "MER",
+        "NEZ",
+        "SAG",
+        "SFE",
+        "UIZ"
+      ],
+      "idw_pm_direct_p2_k5": [
+        "BJU",
+        "CAM",
+        "CCA",
+        "FAR",
+        "MER",
+        "NEZ",
+        "SAC",
+        "SAG",
+        "SFE",
+        "TLA",
+        "UAX",
+        "UIZ"
+      ],
+      "gas4": [
+        "BJU",
+        "CAM",
+        "CCA",
+        "FAR",
+        "MER",
+        "MON",
+        "NEZ",
+        "SAG",
+        "SFE",
+        "UAX",
+        "UIZ"
+      ]
+    },
+    "external_2023_used_for_selection": false,
+    "candidate_order": [
+      "gas4_other_particle",
+      "idw_pm_direct_p2_k5",
+      "gas4"
+    ],
+    "external_2023_blind_independence": false,
+    "external_2023_note": "Se revisaron métricas preliminares de candidatos en RAMA 2023 antes de cerrar la política; el diagnóstico final 2023 no es ciego ni aceptación externa independiente."
+  },
+  {
+    "target": "PM10",
+    "selected_policy": "IDW_peer_gas4",
+    "selection_scope": "RAMA 2022 temporal_seen_station only",
+    "selection_rule": "method-specific admissible inputs; lowest MAE then RMSE on 2022 temporal validation; negative model outputs rejected without clipping",
+    "validation": {
+      "temporal_seen_station": {
+        "n": 11331,
+        "mae": 8.018973616836282,
+        "rmse": 10.954955686614843,
+        "r2": 0.48987770045225887,
+        "bias": -0.09780515677363145
+      },
+      "spatial_same_period": {
+        "n": 23042,
+        "mae": 13.490225439758243,
+        "rmse": 19.898651437886397,
+        "r2": 0.5265394208272234,
+        "bias": 2.5586760195686744
+      },
+      "spatiotemporal_holdout": {
+        "n": 7528,
+        "mae": 9.456315609699423,
+        "rmse": 12.922951158884501,
+        "r2": 0.16381236537408228,
+        "bias": 5.407433765987429
+      }
+    },
+    "rejected_negative_candidates": {
+      "temporal_seen_station": 610,
+      "spatial_same_period": 0,
+      "spatiotemporal_holdout": 17
+    },
+    "min_validation_rows_per_method_station": 500,
+    "method_admission_station_codes": {
+      "gas4_other_particle": [
+        "BJU",
+        "CAM",
+        "MER",
+        "NEZ",
+        "SAG",
+        "SFE",
+        "UIZ"
+      ],
+      "idw_pm_direct_p2_k5": [
+        "BJU",
+        "CAM",
+        "FAC",
+        "MER",
+        "NEZ",
+        "SAG",
+        "SFE",
+        "TAH",
+        "TLA",
+        "TLI",
+        "UIZ"
+      ],
+      "gas4": [
+        "ACO",
+        "ATI",
+        "BJU",
+        "CAM",
+        "CHO",
+        "CUA",
+        "FAC",
+        "MER",
+        "NEZ",
+        "SAG",
+        "SFE",
+        "TAH",
+        "TLI",
+        "UIZ",
+        "VIF"
+      ]
+    },
+    "external_2023_used_for_selection": false,
+    "candidate_order": [
+      "idw_pm_direct_p2_k5",
+      "gas4_other_particle",
+      "gas4"
+    ],
+    "external_2023_blind_independence": false,
+    "external_2023_note": "Se revisaron métricas preliminares de candidatos en RAMA 2023 antes de cerrar la política; el diagnóstico final 2023 no es ciego ni aceptación externa independiente."
+  }
+]

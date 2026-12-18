@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>AirGeoMX · Calidad del aire en la ZMVM</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="AirGeoMX, inicio">
+      <span class="brand-mark" aria-hidden="true">A</span>
+      <span><strong>AirGeoMX</strong><small>Explorador local · ZMVM</small></span>
+    </a>
+    <span class="local-badge"><i aria-hidden="true"></i> Datos en este equipo</span>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <div>
+        
+        <h1 id="page-title">Calidad del aire en estaciones de la ZMVM</h1>
+        
+      </div>
+    </section>
+
+    <nav class="tabs" aria-label="Secciones de AirGeoMX">
+      <button id="tab-explorer" class="active" type="button" aria-current="page">Explorador de calidad del aire</button>
+      <button id="tab-analysis" type="button">Análisis de contaminantes</button>
+      <button id="tab-metrics" type="button">Evaluación de modelos</button>
+      <button id="tab-support" type="button">Cobertura y metodología</button>
+    </nav>
+
+    <section id="explorer-section" class="view-section explorer-section" aria-labelledby="geographic-heading">
+      <div class="geo-toolbar panel">
+        <div class="geo-toolbar-title"><h2 id="geographic-heading">Explorador geográfico de calidad del aire</h2></div>
+        <div class="geo-filters">
+          <label>Contaminante<select id="explorer-pollutant"></select></label>
+          <label>Fecha<input id="explorer-date" type="date" min="2023-01-01" max="2023-12-31" value="2023-07-06"></label>
+          <label>Etiqueta HORA<select id="explorer-hour"></select></label>
+          <label>Estación<select id="explorer-station"><option value="ALL">Todas las estaciones</option></select></label>
+          <label>Municipio o alcaldía<select id="explorer-municipality"><option value="">Toda la ZMVM</option></select></label>
+        </div>
+      </div>
+      <div class="geo-layout">
+        <section class="geo-map-card panel" aria-labelledby="geo-map-title">
+          <div class="section-head"><div><h2 id="geo-map-title">Estaciones RAMA</h2><p id="geo-status" class="muted" role="status" aria-live="polite">Cargando observaciones…</p></div><span id="geo-source" class="source-chip">RAMA 2023</span></div>
+          <label class="geo-mode-control">Mostrar
+            <select id="geo-display-mode" aria-label="Tipo de información del mapa">
+              <option value="availability">Disponibilidad y procedencia</option>
+              <option value="observed">Concentración observada</option>
+              <option value="estimated">Concentración estimada · sólo PM</option>
+            </select>
+          </label>
+          <div class="geo-map-wrap"><canvas id="geo-map" role="img" aria-label="Mapa de estaciones RAMA, sin interpolación de concentraciones"></canvas><div id="geo-tooltip" class="map-tooltip" hidden></div></div>
+          <div id="geo-legend" class="geo-legend" aria-label="Escala cuantitativa o procedencia del mapa"></div>
+          <p class="geo-footnote">Cada símbolo representa una estación y su coordenada documentada. La escala cuantitativa usa unidades de concentración, no categorías sanitarias oficiales. Círculo = medición; rombo = estimación experimental.</p>
+        </section>
+        <aside class="geo-detail panel" aria-labelledby="geo-detail-heading">
+          <div class="section-head"><div><h2 id="geo-detail-heading">Detalle de estación</h2></div></div>
+          <div id="geo-summary" class="geo-summary" aria-live="polite"><p class="placeholder">Selecciona una estación en el mapa.</p></div>
+          <div id="geo-point-detail" class="geo-point-detail" aria-live="polite"></div>
+          
+          
+        </aside>
+      </div>
+      <section class="study-highlights panel" aria-labelledby="study-highlights-heading">
+        <div class="section-head"><div><h2 id="study-highlights-heading">Cobertura y desempeño del estudio</h2></div></div>
+        <div id="study-highlights" class="study-highlight-grid" aria-live="polite"><p class="placeholder">Cargando resultados RAMA y modelos…</p></div>
+        <p class="support-warning">La disponibilidad anual y la recuperación de faltantes describen registros con soporte; no son cobertura geométrica, superficie territorial ni exactitud. El diagnóstico 2023 no es ciego.</p>
+      </section>
+      <details id="legacy-map-details" class="legacy-details panel">
+        <summary>Consulta espacial experimental conservada</summary>
+        <p class="section-intro">Método previo de interpolación local. Es distinto de las observaciones RAMA y no representa una superficie de concentraciones medida.</p>
+        <section id="map-section" class="legacy-map-section" aria-labelledby="explore-heading">
+
+      <div class="explore-grid">
+        <aside class="controls panel">
+          <div class="section-head"><div><span class="eyebrow">EXPLORAR</span><h2 id="explore-heading">Define la consulta</h2></div></div>
+          <label class="local-filter">Contaminante<select id="pollutant" aria-label="Contaminante para exploración geográfica"></select></label>
+          <div class="date-row">
+            <label>Fecha<input id="date" type="date" value="2023-07-06"></label>
+            <label>Hora<select id="hour" aria-label="Hora de la medición"></select></label>
+          </div>
+          <p id="availability" class="availability" role="status" aria-live="polite">Cargando disponibilidad…</p>
+
+          <fieldset class="mode-picker">
+            <legend>Qué quieres ver</legend>
+            <label><input type="radio" name="mode" value="consulta" checked><span><strong>Explorar un punto</strong><small>Estimación si existe soporte</small></span></label>
+            <label><input type="radio" name="mode" value="evaluacion"><span><strong>Retener una estación</strong><small>Comparar sin usar su medición</small></span></label>
+          </fieldset>
+
+          <div id="point-controls">
+            <div class="coordinate-row">
+              <label>Latitud<input id="lat" type="number" step="any" value="19.400000"></label>
+              <label>Longitud<input id="lon" type="number" step="any" value="-99.120000"></label>
+            </div>
+            <details class="compact-details">
+              <summary>Elegir demarcación para orientar el mapa</summary>
+              <label class="full-label">Demarcación<select id="municipality"><option value="">Todas las demarcaciones</option></select></label>
+              <p class="field-note">La demarcación centra y resalta el mapa. La estimación se calcula sólo en la coordenada elegida.</p>
+            </details>
+            <button class="primary" id="estimate" type="button">Consultar este punto <span aria-hidden="true">→</span></button>
+          </div>
+
+          <div id="station-controls" hidden>
+            <label class="full-label">Estación objetivo<select id="target"></select></label>
+            <p class="field-note">La estación objetivo se excluye antes de ordenar los donantes. Su observación se usa después, sólo para el error.</p>
+            <button class="primary" id="evaluate" type="button">Evaluar estación retenida <span aria-hidden="true">→</span></button>
+          </div>
+
+          <div class="rule-box"><strong>Cómo se estima</strong><p>k=5 · vecino más cercano e IDW p=2 · sólo se emite dentro del soporte geométrico establecido. El soporte no garantiza precisión.</p></div>
+        </aside>
+
+        <div class="main-column">
+          <section class="map-panel panel" aria-labelledby="map-heading">
+            <div class="section-head"><div><span class="eyebrow">ZMVM · 84 DEMARCACIONES</span><h2 id="map-heading">Mapa de consulta</h2></div><span id="map-coords" class="map-coords" aria-live="polite"></span></div>
+            <div class="map-wrap">
+              <canvas id="map" tabindex="0" role="img" aria-label="Mapa interactivo de la ZMVM. Use las flechas para mover el punto y Enter para consultar."></canvas>
+              <div id="map-tooltip" class="map-tooltip" hidden></div>
+              <div class="map-tools" aria-label="Zoom del mapa"><button id="zoom-in" type="button" title="Acercar" aria-label="Acercar">+</button><button id="zoom-out" type="button" title="Alejar" aria-label="Alejar">−</button></div>
+              <div class="map-hint">Clic para ubicar · rueda para acercar · arrastra para mover</div>
+            </div>
+            <div class="view-actions"><button id="reset-view" type="button">Ver toda la ZMVM</button><button id="center-point" type="button">Centrar el punto</button></div>
+            <div class="legend" aria-label="Leyenda del mapa">
+              <span><i class="legend-area"></i> Demarcaciones</span><span><i class="legend-station"></i> Con medición</span><span><i class="legend-missing"></i> Sin medición</span><span><i class="legend-donor"></i> Donante seleccionado</span><span><i class="legend-external"></i> Estación externa</span><span><i class="legend-point"></i> Punto consultado</span><span><i class="legend-hull"></i> Soporte de cinco donantes</span>
+            </div>
+          </section>
+          <section class="results panel" id="results" aria-live="polite" aria-busy="false">
+            <div class="section-head"><div><span class="eyebrow">RESULTADO</span><h2>Consulta en el punto</h2></div></div>
+            <p class="placeholder">Selecciona fecha, hora y coordenada para ver la medición y el soporte.</p>
+          </section>
+        </div>
+      </div>
+        </section>
+      </details>
+    </section>
+
+    <div id="analysis-view" class="view-section" hidden>
+    <section id="station-section" class="panel station-section" aria-labelledby="station-heading">
+      <div class="section-head"><div><span class="eyebrow">MEDICIONES OBSERVADAS</span><h2 id="station-heading">Explora una estación</h2></div><span class="source-chip">Sin interpolación</span></div>
+      <p id="station-intro" class="section-intro">Consulta las etiquetas horarias disponibles y los faltantes de la estación seleccionada.</p>
+      <p id="station-unit-note" class="availability caution" role="note" hidden></p>
+      <div class="station-query">
+        <label>Contaminante<select id="station-pollutant" aria-label="Contaminante de la serie por estación"></select></label>
+        <label>Estación<select id="station-select"></select></label>
+        <label>Fecha<input id="station-date" type="date" value="2023-07-06"></label>
+        <label>Hora<select id="station-hour"></select></label>
+      </div>
+      <div id="station-status" class="availability" role="status" aria-live="polite">Selecciona una estación y fecha.</div>
+      <div id="station-observation" class="observation-card" aria-live="polite"></div>
+      <div class="chart-panel">
+        <div class="section-head"><div><h3>Serie horaria observada</h3><p id="chart-caption" class="muted">Los huecos se mantienen como huecos.</p></div></div>
+        <div class="chart-wrap"><canvas id="series-chart" role="img" aria-label="Gráfica de mediciones observadas por etiqueta horaria"></canvas></div>
+      </div>
+      <div class="table-scroll"><table id="series-table" class="data-table"></table></div>
+    </section>
+
+    <section id="rama-section" class="panel rama-section" aria-labelledby="rama-heading">
+      <div class="section-head"><div><span class="eyebrow">MEDICIONES OBSERVADAS · RED RAMA</span><h2 id="rama-heading">Datos horarios de 2023</h2></div><span class="source-chip">RAMA · 32 estaciones</span></div>
+      <p class="section-intro">Consulta las seis variables disponibles. Los faltantes quedan vacíos y la etiqueta horaria se conserva como aparece en la fuente.</p>
+      <div class="rama-controls">
+        <label>Contaminante<select id="rama-pollutant"></select></label>
+        <label>Estación<select id="rama-station"></select></label>
+        <label>Periodo<select id="rama-period"><option value="day">Día</option><option value="month">Mes</option><option value="year">Año</option></select></label>
+      <label id="rama-date-control">Fecha de referencia<input id="rama-date" type="date" min="2023-01-01" max="2023-12-31" value="2023-07-06"></label>
+      </div>
+      <p id="rama-status" class="availability" role="status" aria-live="polite">Cargando datos RAMA…</p>
+      <div class="chart-panel">
+        <div class="section-head"><div><h3 id="rama-chart-title">Serie observada</h3><p id="rama-chart-caption" class="muted">Cada punto corresponde a una etiqueta publicada.</p></div></div>
+        <div class="chart-wrap rama-chart-wrap"><canvas id="rama-chart" role="img" aria-label="Gráfica de puntos de mediciones RAMA observadas"></canvas></div>
+      </div>
+      <div class="table-scroll" id="rama-table-wrap"><table id="rama-table" class="data-table"></table></div>
+      <details class="availability-details"><summary>Disponibilidad de datos por estación</summary><div id="rama-station-availability" class="table-scroll"></div></details>
+      <p class="source-note">O₃, NO₂ y SO₂ se muestran en ppm tras conversión documentada desde ppb; CO permanece en ppm y PM2.5/PM10 en µg/m³. RAMA publica HORA 1–24; sus límites exactos de intervalo no están confirmados. Sin interpolación.</p>
+    </section>
+
+    <section id="analysis-section" class="panel analysis-section" aria-labelledby="analysis-heading">
+      <div class="section-head"><div><span class="eyebrow">ANÁLISIS EXPLORATORIO</span><h2 id="analysis-heading">Análisis RAMA 2023</h2></div><span class="source-chip">Mediciones observadas</span></div>
+      <p class="section-intro">Estadísticas y asociaciones descriptivas de RAMA 2023. Correlación no implica causalidad; este análisis no selecciona ni ajusta los modelos ya evaluados.</p>
+      <div class="analysis-controls">
+        <label>Estación<select id="analysis-station"></select></label>
+        <label>Periodo<select id="analysis-period"><option value="year">Año</option><option value="month">Mes</option><option value="day">Día</option></select></label>
+        <label id="analysis-date-control">Fecha de referencia<input id="analysis-date" type="date" min="2023-01-01" max="2023-12-31" value="2023-07-06"></label>
+        <label>Eje X<select id="scatter-x"></select></label>
+        <label>Eje Y<select id="scatter-y"></select></label>
+        <button class="primary compact-primary" id="run-analysis" type="button">Actualizar análisis <span aria-hidden="true">→</span></button>
+      </div>
+      <p id="analysis-status" class="availability" role="status" aria-live="polite">Selecciona filtros y actualiza el análisis.</p>
+      <section class="analysis-card correlation-card"><h3>Relaciones más relevantes entre gases y partículas</h3><p class="muted">Los ocho pares se ordenan por magnitud absoluta de Pearson. Se muestran Pearson, Spearman y los pares completos usados; signo positivo y negativo indican direcciones opuestas de asociación.</p><div class="table-scroll"><table id="particle-correlations" class="data-table"></table></div></section>
+      <h3>Estadísticas descriptivas y disponibilidad</h3>
+      <div class="table-scroll"><table id="descriptive-table" class="data-table"></table></div>
+      <div class="analysis-matrices">
+        <section class="analysis-card"><h3>Correlación Pearson</h3><p id="pearson-note" class="muted">Coeficiente lineal; n por pareja.</p><div class="table-scroll"><table id="pearson-table" class="matrix-table"></table></div></section>
+        <section class="analysis-card"><h3>Correlación Spearman</h3><p id="spearman-note" class="muted">Coeficiente por rangos; n por pareja.</p><div class="table-scroll"><table id="spearman-table" class="matrix-table"></table></div></section>
+      </div>
+      <section class="analysis-card scatter-card"><div class="section-head"><div><h3>Dispersión entre contaminantes</h3><p id="scatter-caption" class="muted">La correlación usa todos los casos completos; la vista puede mostrar una muestra de puntos.</p></div></div><div class="chart-wrap"><canvas id="scatter-chart" role="img" aria-label="Gráfica de dispersión entre contaminantes RAMA"></canvas></div></section>
+    </section>
+
+    <section id="particles-section" class="panel particles-section" aria-labelledby="particles-heading">
+      <div class="section-head"><div><span class="eyebrow">ESTIMACIÓN EXPERIMENTAL</span><h2 id="particles-heading">Partículas en una estación RAMA</h2></div><span class="source-chip">Misma hora · 2023</span></div>
+      <p class="section-intro">Elige estación, fecha y etiqueta HORA. Para PM2.5/PM10 se aplica el método híbrido que tenga soporte: partícula complementaria observada con gases, donantes IDW de la misma hora o regresión multigás. La medición observada se conserva por separado.</p>
+      <div class="estimator-controls">
+        <label>Objetivo<select id="estimate-target"><option>PM2.5</option><option>PM10</option></select></label>
+        <label>Estación<select id="estimate-station"></select></label>
+        <label>Fecha<input id="estimate-date" type="date" min="2023-01-01" max="2023-12-31" value="2023-01-01"></label>
+        <label>Etiqueta HORA<select id="estimate-hour"></select></label>
+        <button class="primary" id="run-estimate" type="button">Calcular estimación <span aria-hidden="true">→</span></button>
+      </div>
+      
+      <div id="estimate-status" class="availability" role="status" aria-live="polite">Selecciona una estación, fecha y etiqueta horaria.</div>
+      <div id="estimate-result" class="estimate-result" aria-live="polite"><p class="placeholder">La estimación y la medición observada se mostrarán por separado.</p></div>
+      <div class="model-limits"><strong>Alcance</strong><p>La consulta principal usa un híbrido experimental seleccionado con RAMA 2022: PM complementaria observada, IDW de partículas a la misma HORA o regresión multigás. Sólo opera en estaciones y métodos con soporte de validación. Las regresiones exigen cuatro gases simultáneos no negativos; IDW usa sólo PM de donantes válidos. No imputa, no estima municipios ni clasifica riesgo sanitario. La regresión C congelada y sus métricas originales se conservan para comparación.</p></div>
+    </section>
+    </div>
+
+    <section id="metrics-section" class="view-section panel metrics-section" hidden aria-labelledby="evaluation-heading">
+      <div class="section-head"><div><span class="eyebrow">CASOS EVALUADOS</span><h2 id="evaluation-heading">Evaluación</h2></div></div>
+      <div id="particle-eval-wrap">
+      <div class="section-head"><div><span class="eyebrow">MODELOS DE PARTÍCULAS</span><h2>Evaluación externa · resumen principal</h2></div><label class="inline-select">Contaminante objetivo<select id="particle-metrics-target"><option>PM2.5</option><option>PM10</option></select></label></div>
+      <p class="metrics-note">La evaluación científica original corresponde a la regresión C congelada y conserva sus predicciones y denominadores. La nueva política híbrida se seleccionó con validación temporal RAMA 2022; consulta sus métricas aparte.</p>
+      <div id="particle-summary-cards" class="metric-summary" aria-live="polite"></div>
+      <p class="metrics-note">R² describe varianza explicada respecto a la media observada; no es un porcentaje de precisión. El sesgo se calcula como estimado menos observado.</p>
+      <h3>Híbrido experimental · resultado integrado al explorador</h3>
+      <p id="hybrid-policy-note" class="metrics-note">La política final se seleccionó con RAMA 2022. Antes de cerrarla ya se habían revisado resultados preliminares de candidatos en 2023; por eso los resultados finales RAMA 2023 son diagnósticos descriptivos, no validación ciega ni aceptación independiente.</p>
+      <div id="hybrid-summary-cards" class="metric-summary" aria-live="polite"></div>
+      <details class="metrics-details"><summary>Validación espacial y temporal</summary>
+        <p class="metrics-note">Los dos cortes hacia adelante fijan el orden con un periodo y lo evalúan en el periodo siguiente. Son pruebas temporales dentro de 2022, pero no una reserva ciega de todo el proyecto porque esos datos ya se habían explorado en fases previas. La tabla retrospectiva queda como diagnóstico de variación.</p>
+        <div class="table-scroll"><table id="hybrid-forward-table" class="data-table"></table></div>
+        <div class="table-scroll"><table id="hybrid-validation-table" class="data-table"></table></div>
+        <details class="metrics-details"><summary>Diagnóstico retrospectivo con orden fijado en agosto–octubre de 2022</summary>
+          <div class="table-scroll"><table id="hybrid-rolling-table" class="data-table"></table></div>
+        </details>
+      </details>
+      <details class="metrics-details"><summary>Evaluación externa 2023 y cobertura potencial de faltantes</summary>
+        <div class="table-scroll"><table id="hybrid-external-table" class="data-table"></table></div>
+        <div class="table-scroll"><table id="hybrid-gap-table" class="data-table"></table></div>
+      </details>
+      <h3>Validación temporal 2022 · algoritmos y variables</h3>
+      <div class="table-scroll"><table id="validation-model-table" class="data-table"></table></div>
+      <h3>Validación temporal 2022 · comparación A/B/C</h3>
+      <div class="table-scroll"><table id="validation-ablation-table" class="data-table"></table></div>
+      <h3>Evaluación externa 2023 · modelo seleccionado y referencias</h3>
+      <p class="metrics-note">Las métricas globales conservan las predicciones científicas originales, incluidas sus salidas negativas; esta tabla no las recalcula ni las excluye.</p>
+      <div class="table-scroll"><table id="external-global-table" class="data-table"></table></div>
+      <div id="negative-coverage" class="availability"></div>
+      <h3>Externo 2023 · configuración A/B/C</h3>
+      <div class="table-scroll"><table id="external-ablation-table" class="data-table"></table></div>
+      <div class="evaluation-plots"><figure><img id="plot-observed" alt="Mediciones observadas y estimaciones experimentales de 2023"><figcaption>Observado frente a estimado · 2023</figcaption></figure><figure><img id="plot-monthly" alt="Error absoluto medio mensual de la evaluación externa"><figcaption>Error mensual · 2023</figcaption></figure></div>
+      <h3>Modelo seleccionado · desempeño externo por mes</h3>
+      <div class="table-scroll"><table id="external-month-table" class="data-table"></table></div>
+      <h3>Modelo seleccionado · desempeño externo por estación</h3>
+      <div class="table-scroll"><table id="external-station-table" class="data-table"></table></div>
+      <h3>Concentraciones altas · umbrales fijados en entrenamiento</h3>
+      <div class="table-scroll"><table id="external-high-table" class="data-table"></table></div>
+      </div>
+      <hr class="section-divider">
+      <div id="o3-metrics-wrap">
+        <div class="section-head"><div><span class="eyebrow">EVALUACIÓN ANTERIOR</span><h2>O₃ y muestras exploratorias conservadas</h2></div></div>
+        <p class="metrics-note">La evaluación anual O₃ y las muestras acotadas de gases previas se mantienen como antecedentes; sus errores no son una garantía para un punto nuevo ni una prueba totalmente independiente.</p>
+        <div id="metrics-content"></div>
+      </div>
+      <div id="sample-metrics-wrap" hidden>
+        <p id="sample-eval-note" class="metrics-note"></p>
+        <div id="sample-metrics-content"></div>
+      </div>
+    </section>
+
+    <section id="support-section" class="view-section panel support-section" hidden aria-labelledby="support-heading">
+      <div class="section-head"><div><span class="eyebrow">RAMA 2023 · REGISTROS</span><h2 id="support-heading">Disponibilidad anual por estación</h2></div></div>
+      <p class="support-explain">Se cuentan registros RAMA no nulos frente a las etiquetas HORA esperadas por estación. Los negativos se muestran aparte. Esto no representa soporte geométrico, superficie municipal ni exactitud.</p>
+      <div class="annual-availability-controls">
+        <label>Contaminante RAMA<select id="annual-availability-pollutant"></select></label>
+        <label>Periodo<select id="annual-availability-period"></select></label>
+      </div>
+      <p id="annual-availability-status" class="support-warning" role="status" aria-live="polite">Cargando disponibilidad por estación…</p>
+      <div class="table-scroll"><table id="annual-availability-table" class="data-table"></table></div>
+      <details class="legacy-sinaica-details">
+        <summary>Antecedentes: muestra SINAICA del 1–7 de julio de 2023</summary>
+        <p>Las series CO y NO₂ de este bloque proceden de la muestra exploratoria SINAICA del 1–7 de julio; O₃ conserva su fuente anual RAMA. Este mapa de soporte geométrico es un antecedente distinto de la disponibilidad anual por estación mostrada arriba y no representa registros, área ni superficie territorial.</p>
+      <label class="local-filter support-pollutant">Contaminante<select id="support-pollutant" aria-label="Contaminante para cobertura territorial"></select></label>
+      <p id="support-explain" class="support-explain">Antecedente geométrico acotado a la muestra SINAICA.</p>
+      <div class="support-controls"><label>Periodo<select id="support-period"></select></label><span id="support-denominator" role="status" aria-live="polite">Cargando cobertura…</span></div>
+      <p id="support-warning" class="support-warning">El porcentaje describe sólo puntos de la malla y soporte geométrico. No representa superficie municipal, concentración, precisión, riesgo sanitario ni incertidumbre estadística.</p>
+      <div class="support-map-wrap"><canvas id="support-map" tabindex="0" role="img" aria-label="Mapa de puntos de la malla coloreados por frecuencia de soporte geométrico"></canvas><div id="support-tooltip" class="map-tooltip" hidden></div></div>
+      <div class="support-legend" aria-label="Leyenda del porcentaje de etiquetas con soporte"><span><i class="support-color support-zero"></i> 0 %</span><span><i class="support-color support-low"></i> Más de 0 a 25 %</span><span><i class="support-color support-midlow"></i> Más de 25 a 50 %</span><span><i class="support-color support-midhigh"></i> Más de 50 a 75 %</span><span><i class="support-color support-high"></i> Más de 75 a 100 %</span></div>
+      <p id="support-bins" class="support-bins" aria-live="polite"></p>
+      <div class="support-point-controls"><label>Buscar punto por ID<input id="support-point-id" type="text" pattern="P[0-9]{5}" placeholder="P00000" maxlength="6"></label><button id="support-find" type="button">Ver punto</button><button id="support-consult" type="button" disabled>Consultar esta coordenada</button></div>
+      <p id="support-detail" class="support-detail" aria-live="polite">Selecciona un círculo o escribe su ID.</p>
+      </details>
+      <p class="level-method-note">Los niveles bajo, medio y alto son relativos a los percentiles 33.33 y 66.67 de las mediciones RAMA 2023 por contaminante; no son categorías oficiales AIRE Y SALUD ni diagnósticos sanitarios.</p>
+      <details class="norm-method-details"><summary>Normativa del Índice AIRE Y SALUD</summary>
+        <p>La NOM-172-SEMARNAT-2019 se publicó el 20 de noviembre de 2019 y entró en vigor 90 días naturales después. Para los datos históricos RAMA de 2023, esa era la versión vigente. La NOM-172-SEMARNAT-2023 se publicó el 25 de enero de 2024 y entró en vigor 180 días naturales después (23 de julio de 2024).</p>
+        <p>La NOM vigente exige concentraciones horarias con al menos 45 minutos válidos; para CO, promedios móviles de ocho horas con al menos seis horas válidas; para PM, promedios móviles ponderados de doce horas con reglas de horas recientes. Este archivo conserva etiquetas HORA y valores agregados, pero no conserva minutos válidos ni acredita el intervalo físico de cada etiqueta. Por eso aquí no se obtiene una banda oficial ni se emiten recomendaciones sanitarias.</p>
+        <p>Fuentes oficiales: <a href="https://sidof.segob.gob.mx/notas/5579387" target="_blank" rel="noreferrer">NOM-172-SEMARNAT-2019 (DOF)</a> · <a href="https://sidof.segob.gob.mx/notas/docFuente/5715154" target="_blank" rel="noreferrer">NOM-172-SEMARNAT-2023 (DOF)</a>.</p>
+      </details>
+    </section>
+
+    
+  </main>
+</body>
+</html>

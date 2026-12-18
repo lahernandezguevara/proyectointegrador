@@ -1,0 +1,55 @@
+{
+  "primary_target": "PM2.5",
+  "selection_method": "Validation 2022 only: minimum MAE then RMSE, development stations only.",
+  "station_holdout_group_not_used_for_selection": [
+    "ACO",
+    "AJM",
+    "ATI",
+    "BJU",
+    "FAC",
+    "MON",
+    "SAG",
+    "TLI"
+  ],
+  "2022_prior_test_used": false,
+  "2023_external_labels_used_for_selection": false,
+  "targets": {
+    "PM2.5": {
+      "selected_candidate": "linear__C_gases_time_space_station",
+      "selected_model": "linear",
+      "selected_feature_set": "C_gases_time_space_station",
+      "validation_metrics": {
+        "n": 9714.0,
+        "mae": 4.773930771662593,
+        "rmse": 6.232578426712054,
+        "r2": 0.4990314092953285,
+        "bias_estimate_minus_observed": 0.9956133701658683
+      },
+      "selection_rule": "Lowest 2022 temporal-validation MAE then RMSE on development stations; 2023 labels and prior 2022 test were excluded.",
+      "paired_ablation_algorithm_selected_by_2022_validation": "linear",
+      "paired_ablation_rule": "For the winning supervised model family, refit A/B/C variants on all 2022 training+validation rows and compare them on the frozen 2023 cohort; external metrics will not change selection.",
+      "threshold_high_train_p90_ug_m3": 35.0,
+      "station_holdout_validation_rows": 3801,
+      "temporal_validation_seen_rows": 9714
+    },
+    "PM10": {
+      "selected_candidate": "linear__C_gases_time_space_station",
+      "selected_model": "linear",
+      "selected_feature_set": "C_gases_time_space_station",
+      "validation_metrics": {
+        "n": 10186.0,
+        "mae": 10.29657089799821,
+        "rmse": 13.15098279640649,
+        "r2": 0.26869177454456006,
+        "bias_estimate_minus_observed": -2.0635162630497286
+      },
+      "selection_rule": "Lowest 2022 temporal-validation MAE then RMSE on development stations; 2023 labels and prior 2022 test were excluded.",
+      "paired_ablation_algorithm_selected_by_2022_validation": "linear",
+      "paired_ablation_rule": "For the winning supervised model family, refit A/B/C variants on all 2022 training+validation rows and compare them on the frozen 2023 cohort; external metrics will not change selection.",
+      "threshold_high_train_p90_ug_m3": 73.0,
+      "station_holdout_validation_rows": 6660,
+      "temporal_validation_seen_rows": 10186
+    }
+  },
+  "candidate_summary_rows": 44
+}

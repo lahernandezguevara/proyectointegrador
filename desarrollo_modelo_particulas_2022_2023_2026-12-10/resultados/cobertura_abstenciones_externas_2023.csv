@@ -1,0 +1,3 @@
+﻿target,candidate_id,n_external,n_stations,n_negative_model_output,n_negative_co,overlap,n_admissible,coverage_model_output_pct,coverage_joint_rules_pct
+PM2.5,linear__C_gases_time_space_station,72506,15,30,7,0,72469,99.95862411386643,99.94896974043527
+PM10,linear__C_gases_time_space_station,93555,20,115,7,0,93433,99.87707765485543,99.86959542515098

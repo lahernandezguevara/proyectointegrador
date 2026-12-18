@@ -1,0 +1,3 @@
+﻿target,n_selected_predictions,n_negative_estimates,fraction_negative,minimum_estimate_ug_m3,maximum_estimate_ug_m3,negative_high_concentration_rows,evaluation_use
+PM10,93555,115,0.0012292235,-5.0479056,166.43877,0,Raw metrics retain these predictions; integration adapter abstains on negative outputs instead of clipping.
+PM2.5,72506,30,0.00041375886,-2.4664078,73.406164,0,Raw metrics retain these predictions; integration adapter abstains on negative outputs instead of clipping.

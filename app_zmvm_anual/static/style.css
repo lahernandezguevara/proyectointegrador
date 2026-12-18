@@ -1,0 +1,415 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #1c2c2b;
+  background: #f4f6f3;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --ink: #1c2c2b;
+  --muted: #647370;
+  --quiet: #87928f;
+  --line: #dce3de;
+  --paper: #fff;
+  --ground: #f4f6f3;
+  --green: #176b56;
+  --green-dark: #105744;
+  --green-soft: #e9f4ee;
+  --orange: #ac591f;
+  --orange-soft: #fff1e4;
+  --gray-soft: #eef1ef;
+  --shadow: 0 10px 30px rgba(30, 55, 47, .055);
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; background: var(--ground); }
+button, input, select { font: inherit; }
+button, select, input { color: inherit; }
+button { cursor: pointer; }
+button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible, canvas:focus-visible, a:focus-visible {
+  outline: 3px solid #64a88e;
+  outline-offset: 2px;
+}
+[hidden] { display: none !important; }
+
+.topbar {
+  height: 66px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 0 max(28px, calc((100vw - 1540px) / 2));
+  color: #f7faf7;
+  background: #163c34;
+}
+.brand { color: inherit; display: inline-flex; align-items: center; gap: 11px; text-decoration: none; }
+.brand-mark { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 10px; background: #d8e9c4; color: #163c34; font-weight: 800; font-size: 16px; }
+.brand strong { display: block; font-size: 14px; letter-spacing: .01em; }
+.brand small { display: block; margin-top: 1px; color: #bbd0c8; font-size: 10px; }
+.local-badge { display: inline-flex; align-items: center; gap: 8px; color: #d8e8df; font-size: 12px; }
+.local-badge i { width: 7px; height: 7px; border-radius: 50%; background: #a5d58d; box-shadow: 0 0 0 3px #a5d58d25; }
+
+main { width: min(1540px, 100%); padding: 0 28px 28px; margin: 0 auto; }
+.intro { display: flex; align-items: end; justify-content: space-between; gap: 24px; padding: 30px 0 22px; }
+.eyebrow { display: block; color: #54786a; font-size: 10px; font-weight: 750; letter-spacing: .13em; }
+h1 { margin: 7px 0 8px; color: #173a32; font-size: clamp(25px, 3vw, 38px); font-weight: 690; letter-spacing: -.035em; line-height: 1.12; }
+.intro p { max-width: 760px; margin: 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
+.global-filter { flex: 0 0 220px; display: grid; gap: 6px; color: #52645e; font-size: 11px; font-weight: 700; }
+.global-filter select { height: 42px; padding: 0 34px 0 12px; border: 1px solid #bdcdc4; border-radius: 9px; background: var(--paper); color: #203b33; font-size: 14px; font-weight: 650; }
+.tabs { display: flex; gap: 5px; overflow-x: auto; border-bottom: 1px solid var(--line); margin-bottom: 18px; }
+.tabs button { flex: none; padding: 12px 18px 13px; border: 0; border-bottom: 2px solid transparent; background: transparent; color: #657570; font-size: 13px; font-weight: 650; }
+.tabs button:hover { color: var(--green-dark); }
+.tabs button.active { color: var(--green-dark); border-bottom-color: #398568; }
+.view-section { min-height: 300px; }
+.panel { border: 1px solid var(--line); border-radius: 13px; background: var(--paper); box-shadow: var(--shadow); }
+.explore-grid { display: grid; grid-template-columns: minmax(250px, 286px) minmax(0, 1fr); gap: 16px; align-items: start; }
+.controls { padding: 19px; }
+.section-head { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+.section-head h2 { margin: 4px 0 0; color: #203a32; font-size: 17px; font-weight: 680; letter-spacing: -.025em; }
+.section-head h3 { margin: 0; color: #29463d; font-size: 14px; font-weight: 680; }
+.main-column { min-width: 0; display: grid; gap: 14px; }
+.date-row, .coordinate-row { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,.9fr); gap: 9px; }
+.controls label, .station-query label, .compact-details .full-label { display: block; color: #53645f; font-size: 11px; font-weight: 680; }
+.controls input[type=date], .controls input[type=number], .controls select, .station-query input, .station-query select, .compact-details select {
+  width: 100%; height: 38px; margin-top: 6px; padding: 0 9px; border: 1px solid #cad5cf; border-radius: 7px; background: #fff; color: #213a33; font-size: 12px;
+}
+.controls label, .date-row label { margin-top: 15px; }
+.availability { margin: 14px 0 0; padding: 10px 11px; border-left: 3px solid #49866d; border-radius: 0 7px 7px 0; background: #edf5ef; color: #365d4c; font-size: 11px; line-height: 1.45; }
+.availability.error { border-color: #ae5a35; background: #fff2eb; color: #80442d; }
+.availability.caution { border-color: #b8793f; background: #fff5e9; color: #70431f; }
+.mode-picker { margin: 18px 0 2px; border: 0; padding: 0; }
+.mode-picker legend { margin-bottom: 8px; color: #56675f; font-size: 11px; font-weight: 700; }
+.mode-picker label { display: flex; align-items: flex-start; gap: 9px; margin: 0 0 7px; padding: 9px; border: 1px solid #e0e7e2; border-radius: 8px; cursor: pointer; }
+.mode-picker label:has(input:checked) { border-color: #83b29c; background: #f1f7f2; }
+.mode-picker input { margin: 3px 0 0; accent-color: var(--green); }
+.mode-picker strong { display: block; color: #30483f; font-size: 12px; font-weight: 680; }
+.mode-picker small { display: block; margin-top: 3px; color: #72807b; font-size: 10px; font-weight: 450; line-height: 1.35; }
+.coordinate-row { margin-top: 3px; }
+.compact-details { margin-top: 13px; }
+.compact-details summary { color: #48665a; font-size: 10px; font-weight: 650; cursor: pointer; }
+.compact-details .full-label { margin-top: 10px; }
+.field-note { margin: 8px 0 0; color: #77847f; font-size: 10px; line-height: 1.45; }
+.primary { width: 100%; display: flex; justify-content: space-between; align-items: center; margin-top: 15px; padding: 11px 13px; border: 0; border-radius: 8px; background: var(--green); color: #fff; font-size: 12px; font-weight: 700; transition: background-color .15s ease, transform .15s ease; }
+.primary:hover { background: var(--green-dark); }
+.primary:active { transform: translateY(1px); }
+.rule-box { margin-top: 19px; padding: 11px 12px; border: 1px solid #e1e9dd; border-radius: 8px; background: #f8faf6; color: #64746b; font-size: 10px; line-height: 1.5; }
+.rule-box strong { color: #375b48; font-size: 10px; }
+.rule-box p { margin: 4px 0 0; }
+
+.map-panel { padding: 17px 17px 11px; }
+.map-coords { color: #75817d; font-size: 10px; font-variant-numeric: tabular-nums; }
+.map-wrap { position: relative; height: min(60vh, 590px); min-height: 410px; overflow: hidden; margin-top: 12px; border: 1px solid #dce5df; border-radius: 9px; background: #f7faf7; }
+canvas { display: block; width: 100%; height: 100%; }
+#map { cursor: crosshair; }
+.map-tools { position: absolute; top: 12px; right: 12px; display: grid; gap: 5px; }
+.map-tools button { width: 32px; height: 32px; border: 1px solid #d0dad4; border-radius: 8px; background: #fffffff0; color: #345b4b; font-size: 19px; line-height: 1; box-shadow: 0 2px 8px #152b2410; }
+.map-tools button:hover { background: #eff6ef; }
+.map-hint { position: absolute; bottom: 10px; left: 10px; max-width: calc(100% - 20px); padding: 6px 8px; border: 1px solid #dce5de; border-radius: 6px; background: #ffffffed; color: #536b60; font-size: 9px; }
+.map-tooltip { position: absolute; z-index: 2; max-width: 220px; padding: 7px 9px; border-radius: 6px; background: #1b3f34; color: #fff; font-size: 10px; pointer-events: none; box-shadow: 0 5px 15px #1b342633; }
+.view-actions { display: flex; gap: 7px; margin-top: 9px; }
+.view-actions button, .support-point-controls button { padding: 7px 10px; border: 1px solid #c9d8ce; border-radius: 7px; background: #f8faf8; color: #365d4a; font-size: 10px; font-weight: 650; }
+.view-actions button:hover, .support-point-controls button:hover:not(:disabled) { background: #edf5ef; }
+.legend, .support-legend { display: flex; flex-wrap: wrap; gap: 9px 15px; padding: 11px 2px 1px; color: #697771; font-size: 9px; }
+.legend span, .support-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend i { display: inline-block; width: 9px; height: 9px; }
+.legend-area { border: 1px solid #93b3a2; background: #dfece4; }
+.legend-station { border-radius: 50%; background: #08796f; box-shadow: 0 0 0 1px #08796f; }
+.legend-missing { border-radius: 50%; background: #a5b0aa; }
+.legend-donor { border-radius: 50%; background: #77549a; }
+.legend-external { border: 1.5px solid #32443d; border-radius: 50%; }
+.legend-point { border: 2px solid #fff; border-radius: 50%; background: #e56c4f; box-shadow: 0 0 0 1px #e56c4f; }
+.legend-hull { border: 1.5px solid #dc855f; background: #f8e8dc; }
+.results { padding: 16px 18px; }
+.placeholder { margin: 13px 0 2px; color: #798580; font-size: 12px; }
+.result-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 12px 0 7px; }
+.status { display: inline-flex; align-items: center; gap: 6px; padding: 6px 9px; border-radius: 999px; font-size: 10px; font-weight: 720; }
+.status.ok { background: var(--green-soft); color: #216144; }
+.status.warn { background: var(--orange-soft); color: #8d4b1f; }
+.status.out { background: var(--gray-soft); color: #53615c; }
+.point-line { margin: 7px 0; color: #64736e; font-size: 10px; line-height: 1.5; }
+.point-line strong { color: #354b42; }
+.estimate-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 9px; margin: 11px 0; }
+.estimate-card { padding: 11px 12px; border: 1px solid #e0e7e1; border-radius: 9px; background: #fbfcfa; }
+.estimate-card.observed { background: #f1f7f2; }
+.estimate-card.no-support { background: #fff6ed; }
+.estimate-card small { display: block; color: #6d7b74; font-size: 9px; }
+.estimate-card strong { display: block; margin: 4px 0; color: #1e624c; font-size: 21px; font-variant-numeric: tabular-nums; font-weight: 680; letter-spacing: -.025em; }
+.estimate-card span { display: block; color: #78837e; font-size: 9px; line-height: 1.4; }
+.details-title { margin: 15px 0 6px; color: #3b5549; font-size: 11px; font-weight: 700; }
+.data-table { width: 100%; border-collapse: collapse; font-size: 10px; }
+.data-table th { background: #f4f7f4; color: #586b61; text-align: left; font-weight: 700; }
+.data-table th, .data-table td { padding: 7px 8px; border-bottom: 1px solid #e8ede9; white-space: nowrap; }
+.data-table td { color: #455850; }
+.table-scroll { max-width: 100%; overflow-x: auto; }
+.measurements { display: flex; flex-wrap: wrap; gap: 5px; }
+.measurement { padding: 5px 7px; border: 1px solid #dfe7e1; border-radius: 6px; color: #52675d; font-size: 9px; }
+.measurement.missing { background: #f5f6f5; color: #89928e; }
+.measurement.target { border-color: #e5ac83; background: #fff7f0; }
+
+.station-section, .metrics-section, .support-section { padding: 22px; }
+.section-intro, .muted { margin: 8px 0 15px; color: var(--muted); font-size: 12px; line-height: 1.5; }
+.source-chip { padding: 6px 9px; border: 1px solid #d8e5da; border-radius: 999px; background: #f2f7f2; color: #476b57; font-size: 10px; font-weight: 650; }
+.station-query { display: grid; grid-template-columns: minmax(180px,1fr) minmax(160px,.7fr) minmax(190px,1fr); gap: 10px; align-items: end; }
+.station-query label { font-size: 11px; }
+.station-query input, .station-query select { margin-top: 6px; height: 40px; font-size: 12px; }
+.observation-card { min-height: 68px; display: flex; align-items: center; gap: 16px; margin: 12px 0; padding: 12px 14px; border: 1px solid #dfe8e1; border-radius: 9px; background: #f9fbf8; }
+.observation-card .observation-label { color: #62746a; font-size: 10px; }
+.observation-card strong { display: block; margin-top: 3px; color: #1d624b; font-size: 23px; font-variant-numeric: tabular-nums; }
+.observation-card .observation-meta { color: #738179; font-size: 10px; }
+.chart-panel { margin: 14px 0; padding: 14px; border: 1px solid #e1e8e3; border-radius: 10px; }
+.chart-panel .section-head { align-items: flex-start; }
+.chart-panel .muted { margin: 5px 0 0; font-size: 10px; }
+.chart-wrap { height: 270px; margin-top: 8px; }
+#series-chart { width: 100%; height: 100%; }
+#series-table th, #series-table td { white-space: normal; }
+.metrics-note { margin: 15px 0; padding: 12px 14px; border-left: 3px solid #8f9f72; border-radius: 0 8px 8px 0; background: #f6f8f0; color: #596751; font-size: 11px; line-height: 1.55; }
+.metrics-section h3 { margin: 21px 0 7px; color: #385346; font-size: 13px; }
+.metrics-section p { color: #62736b; font-size: 11px; line-height: 1.5; }
+.metrics-section label { color: #566b5e; font-size: 11px; font-weight: 650; }
+.metrics-section select { display: block; min-width: 150px; height: 34px; margin: 6px 0 12px; padding: 0 8px; border: 1px solid #cad7cd; border-radius: 6px; background: white; font-size: 11px; }
+.no-eval-list { padding: 11px; border-radius: 7px; background: #f0f2ef; color: #586762 !important; font-size: 12px !important; font-weight: 650; }
+.no-eval { background: #f4f5f4; color: #727c77; }
+.support-explain, .support-warning, .support-detail, .support-bins { color: #586a61; font-size: 11px; line-height: 1.55; }
+.support-explain { max-width: 900px; margin: 9px 0 12px; }
+.support-warning { padding: 10px 12px; border-left: 3px solid #90a89b; border-radius: 0 7px 7px 0; background: #f2f6f2; }
+.support-controls, .support-point-controls { display: flex; align-items: end; gap: 10px; flex-wrap: wrap; margin: 14px 0; }
+.support-controls label, .support-point-controls label { color: #54675e; font-size: 10px; font-weight: 700; }
+.support-controls select, .support-point-controls input { display: block; min-width: 170px; height: 36px; margin-top: 5px; padding: 0 9px; border: 1px solid #cbd7cf; border-radius: 7px; background: #fff; font-size: 11px; }
+.support-controls span { padding-bottom: 7px; color: #4e6b5d; font-size: 10px; }
+.support-map-wrap { position: relative; height: min(60vh,560px); min-height: 380px; overflow: hidden; border: 1px solid #dce5df; border-radius: 9px; background: #f7faf7; }
+.support-map-wrap canvas { cursor: crosshair; }
+.support-legend { gap: 10px 17px; padding: 12px 0 3px; font-size: 10px; }
+.support-color { display: inline-block; width: 12px; height: 12px; border: 1px solid #fff; border-radius: 50%; box-shadow: 0 0 0 1px #a2b1a7; }
+.support-zero { background: #b7c0ba; }.support-low { background: #b0ddc8; }.support-midlow { background: #72ba99; }.support-midhigh { background: #398869; }.support-high { background: #205844; }
+.support-point-controls button { min-height: 36px; }
+.support-point-controls button:disabled { opacity: .48; cursor: default; }
+.support-detail { color: #385846; font-weight: 650; }
+footer { padding: 23px 2px 5px; color: #7d8983; font-size: 10px; line-height: 1.55; }
+
+.geo-toolbar { display: grid; grid-template-columns: minmax(220px,.8fr) minmax(520px,1.8fr); gap: 22px; align-items: center; padding: 16px 19px; }
+.geo-toolbar-title h2 { margin: 4px 0 5px; color: #203a32; font-size: 17px; }
+.geo-filters { display: grid; grid-template-columns: 1fr 1fr .9fr 1.2fr 1.3fr; gap: 9px; align-items: end; }
+.geo-filters label { display: grid; gap: 5px; color: #53645f; font-size: 10px; font-weight: 680; }
+.geo-filters select, .geo-filters input { min-width: 0; width: 100%; height: 37px; padding: 0 8px; border: 1px solid #cad5cf; border-radius: 7px; background: white; font-size: 11px; }
+.geo-layout { display: grid; grid-template-columns: minmax(0,1.7fr) minmax(300px,.75fr); gap: 13px; margin-top: 13px; align-items: stretch; }
+.geo-map-card, .geo-detail { min-width: 0; padding: 15px; }
+.geo-map-card .section-head { align-items: flex-start; }
+.geo-map-card .section-head h2 { margin: 0; color: #203a32; font-size: 16px; }
+.geo-map-card .section-head .muted { margin: 5px 0 0; font-size: 10px; }
+.geo-map-wrap { position: relative; height: min(66vh,650px); min-height: 430px; margin-top: 7px; overflow: hidden; border: 1px solid #dce5df; border-radius: 9px; background: #f7faf7; }
+#geo-map { width: 100%; height: 100%; cursor: pointer; }
+.geo-legend { display: flex; flex-wrap: wrap; gap: 9px 14px; padding: 11px 2px 2px; color: #62716a; font-size: 9px; }
+.geo-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.geo-dot { display: inline-block; flex: 0 0 9px; width: 9px; height: 9px; border-radius: 50%; background: #9aa59f; }
+.observed-dot { background: #166b8f; }.estimated-dot { background: #76539a; }.missing-dot { background: #9ca9a3; }.abstained-dot { background: #b38335; }.quality-dot { background: #566a75; }
+.estimate-observation-key { position: relative; width: 11px; height: 11px; border: 1px solid #fff; background: #7353a6; box-shadow: 0 0 0 1px #7353a6; }.estimate-observation-key b { position: absolute; right: -4px; top: -4px; width: 6px; height: 6px; border: 1px solid #fff; border-radius: 50%; background: #08796f; }
+.geo-mode-control { display: grid; grid-template-columns: auto minmax(210px,280px); gap: 9px; align-items: center; margin: 10px 0 4px; color: #53645f; font-size: 10px; font-weight: 700; }
+.geo-mode-control select, .annual-availability-controls select { min-width: 0; min-height: 36px; border: 1px solid #cad5cf; border-radius: 7px; padding: 0 9px; background: #fff; color: #243b32; }
+.geo-diamond { transform: rotate(45deg); border-radius: 1px; }
+.geo-gradient-key { display: grid; grid-template-columns: auto minmax(110px,220px) auto; align-items: center; gap: 7px; font-variant-numeric: tabular-nums; }
+.geo-gradient-key i { height: 9px; border-radius: 6px; background: linear-gradient(90deg,#eff5fa,#c6d9e8,#74a9cf,#2878a8,#123f63); }
+.geo-legend small { flex-basis: 100%; color: #78847e; }
+.geo-footnote { margin: 6px 1px 0; color: #78847e; font-size: 9px; line-height: 1.45; }
+.study-highlights { margin-top: 13px; padding: 15px; }
+.study-highlight-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 9px; }
+.study-highlight { min-width: 0; padding: 11px; border: 1px solid #e2e9e3; border-radius: 8px; background: #fbfcfa; }
+.study-highlight h3 { margin: 0 0 8px; color: #2b4b3d; font-size: 11px; }
+.study-highlight p { margin: 5px 0; color: #53645f; font-size: 10px; line-height: 1.45; }
+.study-highlight small { display: block; margin-top: 8px; color: #77837d; font-size: 9px; line-height: 1.45; }
+.annual-pollutant-pills { display: flex; flex-wrap: wrap; gap: 5px; }
+.annual-pollutant-pills span { padding: 4px 6px; border-radius: 5px; background: #edf3f6; color: #325368; font-size: 9px; }
+.geo-no-data { margin: 8px 0 0; color: #65756d; font-size: 10px; line-height: 1.45; }
+.text-button { display: inline; border: 0; padding: 0; background: none; color: #176b8c; text-decoration: underline; cursor: pointer; font: inherit; font-weight: 700; }
+.annual-availability-controls { display: flex; flex-wrap: wrap; gap: 12px; margin: 12px 0; }
+.annual-availability-controls label { display: grid; gap: 5px; min-width: 200px; color: #53645f; font-size: 10px; font-weight: 700; }
+.availability-cell { display: grid; grid-template-columns: 48px minmax(72px,1fr); align-items: center; gap: 8px; font-variant-numeric: tabular-nums; }
+.availability-track { display: block; height: 7px; overflow: hidden; border-radius: 6px; background: #e7ece9; }
+.availability-track b { display: block; height: 100%; border-radius: inherit; background: #2878a8; }
+.legacy-sinaica-details { margin: 18px 0 12px; padding: 12px; border: 1px solid #e1e8e2; border-radius: 8px; background: #fafbf9; }
+.legacy-sinaica-details summary { color: #52665d; font-size: 11px; font-weight: 700; cursor: pointer; }
+.legacy-sinaica-details > p { color: #77837d; font-size: 10px; line-height: 1.5; }
+.geo-detail .section-head { margin-bottom: 10px; }
+.geo-count-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+.geo-count-grid > div { display: grid; gap: 2px; padding: 9px; border: 1px solid #e2e9e3; border-radius: 8px; background: #fbfcfa; }
+.geo-count-grid strong { color: #235d49; font-size: 20px; font-variant-numeric: tabular-nums; }.geo-count-grid span { color: #738078; font-size: 9px; }
+.geo-status-label { display: flex; align-items: center; gap: 7px; margin: 8px 0; color: #425d4f; font-size: 11px; font-weight: 700; }
+.geo-value-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; margin: 9px 0; }
+.geo-value-card { min-width: 0; padding: 9px; border: 1px solid #e1e8e1; border-radius: 8px; background: #fafbf9; }.geo-value-card.observed { background: #f0f7f2; }.geo-value-card.estimate { background: #f5f1fa; border-color: #e1d9ef; }
+.geo-value-card small { display: block; color: #6a7971; font-size: 9px; }.geo-value-card strong { display: block; margin-top: 4px; color: #245b49; font-size: 17px; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.geo-metadata { display: grid; gap: 7px; margin: 11px 0; }.geo-metadata div { display: grid; grid-template-columns: 105px 1fr; gap: 7px; }.geo-metadata dt { color: #76837c; font-size: 9px; }.geo-metadata dd { margin: 0; color: #43584e; font-size: 10px; overflow-wrap: anywhere; }
+.geo-reason { padding: 8px; border-left: 3px solid #c9894f; background: #fff7ed; color: #735135; font-size: 10px; line-height: 1.45; }
+.legacy-details { margin-top: 13px; padding: 12px 15px; }.legacy-details summary { color: #456357; font-size: 11px; font-weight: 700; cursor: pointer; }.legacy-map-section { margin-top: 12px; }
+
+@media (max-width: 980px) {
+  main { padding-right: 18px; padding-left: 18px; }
+  .topbar { padding-right: 18px; padding-left: 18px; }
+  .explore-grid { grid-template-columns: minmax(230px, 270px) minmax(0,1fr); gap: 12px; }
+  .map-wrap { height: 54vh; min-height: 380px; }
+  .controls { padding: 15px; }
+  .geo-toolbar { grid-template-columns: 1fr; gap: 12px; }
+  .geo-layout { grid-template-columns: minmax(0,1.4fr) minmax(270px,.9fr); }
+  .geo-filters { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}
+@media (max-width: 720px) {
+  main { padding-right: 12px; padding-left: 12px; }
+  .topbar { height: 58px; padding-right: 12px; padding-left: 12px; }
+  .intro { align-items: stretch; flex-direction: column; padding: 22px 0 16px; gap: 13px; }
+  .global-filter { flex-basis: auto; max-width: 320px; }
+  .tabs { margin-bottom: 12px; }
+  .tabs button { padding: 11px 13px 12px; }
+  .explore-grid { grid-template-columns: 1fr; }
+  .controls { order: 1; }
+  .main-column { order: 2; }
+  .map-wrap { height: 55vh; min-height: 340px; }
+  .station-section, .metrics-section, .support-section { padding: 15px; }
+  .station-query { grid-template-columns: 1fr 1fr; }
+  .station-query label:first-child { grid-column: 1 / -1; }
+  .chart-wrap { height: 230px; }
+  .support-map-wrap { height: 45vh; min-height: 320px; }
+  .estimate-grid { grid-template-columns: 1fr; }
+  .geo-layout { grid-template-columns: 1fr; }
+  .study-highlight-grid { grid-template-columns: 1fr 1fr; }
+  .geo-map-wrap { height: 53vh; min-height: 340px; }
+  .geo-filters { grid-template-columns: 1fr 1fr; }
+  .geo-mode-control { grid-template-columns: 1fr; }
+  .geo-toolbar { padding: 14px; }
+  .geo-map-card, .geo-detail { padding: 13px; }
+}
+@media (max-width: 420px) {
+  .local-badge { font-size: 0; }
+  .local-badge i { width: 8px; height: 8px; }
+  .date-row, .coordinate-row { grid-template-columns: 1fr 1fr; }
+  .station-query { grid-template-columns: 1fr; }
+  .station-query label:first-child { grid-column: auto; }
+  .map-wrap { min-height: 300px; }
+  .legend { gap: 8px 10px; }
+  .geo-filters { grid-template-columns: 1fr 1fr; }
+  .study-highlight-grid { grid-template-columns: 1fr; }
+  .geo-metadata div { grid-template-columns: 90px 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+}
+
+/* RAMA 2023 and experimental particulate analysis */
+.tabs { flex-wrap: wrap; row-gap: 2px; }
+.rama-section, .analysis-section, .particles-section { padding: 22px; }
+.rama-controls, .analysis-controls, .estimator-controls {
+  display: grid; grid-template-columns: repeat(4, minmax(125px, 1fr)); gap: 12px;
+  align-items: end; margin: 18px 0 10px;
+}
+.analysis-controls { grid-template-columns: repeat(5, minmax(110px, 1fr)) auto; }
+.estimator-controls { grid-template-columns: repeat(4, minmax(130px, 1fr)) auto; }
+.rama-controls label, .analysis-controls label, .estimator-controls label, .inline-select {
+  display: grid; gap: 5px; color: #52665e; font-size: 11px; font-weight: 650;
+}
+.rama-controls input, .rama-controls select, .analysis-controls input, .analysis-controls select,
+.estimator-controls input, .estimator-controls select, .inline-select select {
+  width: 100%; min-width: 0; height: 38px; padding: 0 9px; border: 1px solid #cbd8d0;
+  border-radius: 9px; background: #fff; font-size: 12px;
+}
+.compact-primary { min-height: 38px; padding: 8px 12px; white-space: nowrap; }
+.rama-chart-wrap { height: 350px; }
+#rama-chart, #scatter-chart { width: 100%; height: 100%; display: block; }
+.source-note { color: var(--muted); font-size: 11px; line-height: 1.55; margin: 12px 0 0; }
+.analysis-section > h3, .metrics-section > h3 { margin: 22px 0 8px; }
+.analysis-matrices { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; margin-top: 18px; }
+.analysis-card { min-width: 0; padding: 14px; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.analysis-card h3 { margin: 0 0 4px; color: #385346; font-size: 13px; }
+.analysis-card .muted { margin: 3px 0 9px; }
+.matrix-table { width: 100%; border-collapse: collapse; font-size: 10px; font-variant-numeric: tabular-nums; }
+.matrix-table th, .matrix-table td { min-width: 51px; padding: 7px 6px; border-bottom: 1px solid #e8ede9; text-align: right; }
+.matrix-table td small { display: block; color: #87928f; font-size: 8px; white-space: nowrap; }
+.matrix-table th { position: sticky; top: 0; background: #f4f7f4; color: #566b60; font-weight: 700; }
+.matrix-table th:first-child, .matrix-table td:first-child { position: sticky; left: 0; text-align: left; background: #f7f9f7; }
+.scatter-card { margin-top: 14px; }
+#scatter-chart { height: 330px; }
+.section-divider { height: 1px; border: 0; margin: 28px 0 24px; background: var(--line); }
+.metrics-section .section-head h2 { color: #203a32; }
+.inline-select { grid-template-columns: auto minmax(100px, 150px); align-items: center; }
+.evaluation-plots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 18px 0 4px; }
+.evaluation-plots figure { min-width: 0; margin: 0; padding: 12px; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.evaluation-plots img { display: block; width: 100%; height: auto; }
+.evaluation-plots figcaption { margin-top: 7px; color: var(--muted); font-size: 11px; }
+.negative-coverage { margin-top: 8px; }
+.metrics-section tr.selected-row { background: #eef7f1; font-weight: 650; }
+.estimator-controls { grid-template-columns: repeat(4, minmax(130px, 1fr)) auto; }
+.estimate-result { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 16px 0; }
+.estimate-result .estimate-card { min-height: 104px; padding: 16px; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.estimate-result .estimate-card.estimated { border-color: #a8cdbb; background: #f5faf6; }
+.estimate-result .estimate-card.observed { background: #f5f7f5; }
+.estimate-result .estimate-card small { color: var(--muted); font-size: 11px; }
+.estimate-result .estimate-card strong { font-size: clamp(20px, 3vw, 28px); }
+.model-limits { padding: 12px 14px; border-left: 3px solid #86ae99; background: #f2f7f3; color: #4c6258; font-size: 11px; line-height: 1.5; }
+.model-limits p { margin: 4px 0 0; }
+.estimation-meta { grid-column: 1 / -1; margin: 0; color: var(--muted); font-size: 11px; line-height: 1.5; }
+.chart-tooltip { position: absolute; z-index: 2; pointer-events: none; padding: 6px 8px; border-radius: 7px; color: #fff; background: rgba(24, 48, 40, .92); font-size: 10px; }
+.chart-panel, .scatter-card { min-width: 0; }
+
+/* Academic delivery hierarchy and responsive summaries */
+.local-filter { display: grid; gap: 6px; margin: 13px 0 4px; color: #52645e; font-size: 11px; font-weight: 700; }
+.local-filter select { width: 100%; height: 38px; padding: 0 10px; border: 1px solid #cbd7cf; border-radius: 8px; background: #fff; font-size: 12px; }
+.support-pollutant { max-width: 300px; margin: 16px 0 4px; }
+.availability-details { margin: 14px 0 6px; border: 1px solid var(--line); border-radius: 10px; background: #fafcf9; }
+.availability-details summary { padding: 10px 12px; color: #3e6653; font-size: 11px; font-weight: 700; cursor: pointer; }
+.availability-details .table-scroll { padding: 0 10px 10px; }
+.metrics-details { margin: 12px 0; border: 1px solid var(--line); border-radius: 10px; background: #fafcf9; }
+.metrics-details summary { padding: 10px 12px; color: #3e6653; font-size: 11px; font-weight: 700; cursor: pointer; }
+.metrics-details .table-scroll { padding: 0 10px 10px; }
+.correlation-card { margin: 14px 0 18px; }
+.correlation-card .muted { line-height: 1.45; }
+.metric-summary { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 14px 0 10px; }
+.metric-card { min-width: 0; padding: 13px 14px; border: 1px solid #dce7df; border-radius: 11px; background: linear-gradient(145deg, #fff, #f6faf6); }
+.metric-card span { display: block; color: #60756a; font-size: 10px; font-weight: 650; }
+.metric-card strong { display: block; margin: 6px 0 2px; color: #1b5842; font-size: clamp(17px, 1.6vw, 24px); font-variant-numeric: tabular-nums; line-height: 1.15; }
+.metric-card small { display: block; color: #74827b; font-size: 9px; line-height: 1.4; }
+.metrics-section #particle-eval-wrap > h3 { margin-top: 24px; }
+.station-query { grid-template-columns: repeat(5, minmax(130px, 1fr)); }
+.estimate-result .estimate-card.not-estimated { border-color: #df9c75; background: #fff4ed; }
+.estimate-result .estimate-card.not-estimated strong { color: #98451e; font-size: clamp(16px, 2vw, 21px); }
+.estimate-result .estimate-card.gas-inputs { grid-column: 1 / -1; }
+.gas-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 9px; margin-top: 10px; }
+.gas-grid .measurement { display: grid; gap: 3px; padding: 9px 10px; border: 1px solid #dce7df; border-radius: 8px; background: #f9fbf9; }
+.gas-grid .measurement strong { margin: 0; color: #225c47; font-size: 17px; }
+.gas-grid .measurement small { font-size: 9px; }
+.gas-grid .measurement b { color: #384f43; font-size: 11px; font-variant-numeric: tabular-nums; }
+@media (max-width: 1050px) {
+  .metric-summary { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .station-query { grid-template-columns: repeat(3, minmax(130px, 1fr)); }
+}
+@media (max-width: 720px) {
+  .metric-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .station-query { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gas-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 420px) {
+  .metric-summary, .station-query, .gas-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 980px) {
+  .analysis-controls { grid-template-columns: repeat(3, minmax(120px, 1fr)); }
+  .estimator-controls { grid-template-columns: repeat(3, minmax(130px, 1fr)); }
+}
+@media (max-width: 720px) {
+  .rama-section, .analysis-section, .particles-section { padding: 15px; }
+  .rama-controls, .analysis-controls, .estimator-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .analysis-matrices, .evaluation-plots, .estimate-result { grid-template-columns: 1fr; }
+  .compact-primary, .estimator-controls .primary { grid-column: 1 / -1; }
+  .rama-chart-wrap { height: 290px; }
+  #scatter-chart { height: 290px; }
+  .matrix-table { min-width: 600px; }
+}
+@media (max-width: 420px) {
+  .rama-controls, .analysis-controls, .estimator-controls { grid-template-columns: 1fr; }
+  .inline-select { grid-template-columns: 1fr; }
+  .compact-primary, .estimator-controls .primary { grid-column: auto; }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .analysis-card, .evaluation-plots figure { background: #fff; backdrop-filter: none; }
+}
+
+.eyebrow { display:none; }
+.panel { box-shadow:none; }
+.concentration-level { display:inline-block; margin-left:5px; font-size:10px; font-weight:600; white-space:nowrap; }
+.level-low { color:#315f78; } .level-medium { color:#845d22; } .level-high { color:#8a4f40; }
+.level-method-note { margin:12px 0; color:#53625a; font-size:12px; }
+.geo-value-card strong { display:flex; flex-wrap:wrap; align-items:baseline; gap:2px; }

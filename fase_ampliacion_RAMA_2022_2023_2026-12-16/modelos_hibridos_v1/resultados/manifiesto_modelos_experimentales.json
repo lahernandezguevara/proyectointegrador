@@ -1,0 +1,68 @@
+{
+  "selection_data": "RAMA 2022 training through 2022-08-07 and temporal validation 2022-08-08 to 2022-10-19",
+  "final_fit_data": "2022-01-01 to 2022-10-19, development stations only; 2022 Q4 and 2023 excluded",
+  "heldout_stations": [
+    "ACO",
+    "AJM",
+    "ATI",
+    "BJU",
+    "FAC",
+    "MON",
+    "SAG",
+    "TLI"
+  ],
+  "artifacts": [
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/modelos/PM10_gas4_NO_train2022jan_oct19.joblib",
+      "bytes": 1761,
+      "sha256": "18b51dbee339898d9d6d1303cea4c0a460eaa56c3bf50dfac49c633122ba496f"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/modelos/PM10_gas4_NOX_train2022jan_oct19.joblib",
+      "bytes": 1762,
+      "sha256": "444d4178bf23d1bd46effcfc4c1786b2073c72f5a4bd58d374c775a51961e311"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/modelos/PM10_gas4_other_particle_train2022jan_oct19.joblib",
+      "bytes": 1783,
+      "sha256": "221d1d52be33fca8887714e829894f1fe77884f6187788b361d0a623265a5bd4"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/modelos/PM10_gas4_train2022jan_oct19.joblib",
+      "bytes": 1762,
+      "sha256": "b1cc8d153f0075ff3b6706583e642b4d5b4885792592d091cea35d2100e88cc4"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/modelos/PM10_gas4_weather_train2022jan_oct19.joblib",
+      "bytes": 1977,
+      "sha256": "af1a060e4e9b1ab53df0006df2f3d5c8b63ed02f0938e4e6babab621aaa4e93d"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/modelos/PM25_gas4_NO_train2022jan_oct19.joblib",
+      "bytes": 1762,
+      "sha256": "c433b355168d463dfefc9dca7b4656d4885d5fcbc8f1329dc59f8afa86ad2066"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/modelos/PM25_gas4_NOX_train2022jan_oct19.joblib",
+      "bytes": 1763,
+      "sha256": "2902447e92137e3bf074782a92f40b86e4f2833f92faa2581ecbd6477723c76b"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/modelos/PM25_gas4_other_particle_train2022jan_oct19.joblib",
+      "bytes": 1784,
+      "sha256": "bbf2d5ad50a435210d0a0996b39e8974a05b8ade6b07a4b34e5af2de9f7f2cd7"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/modelos/PM25_gas4_train2022jan_oct19.joblib",
+      "bytes": 1763,
+      "sha256": "c27f0907576ffeb7c68fab13460c93e5e3e962a0e5efdabdaef8920a30df328e"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/modelos/PM25_gas4_weather_train2022jan_oct19.joblib",
+      "bytes": 1978,
+      "sha256": "8c1118bf41908168b07555cb831d817930ebc3c02ab22983d4db1205c5f14c7b"
+    }
+  ],
+  "frozen_models_modified": false,
+  "external_2023_used_for_selection": false
+}

@@ -1,0 +1,3 @@
+﻿target,policy,scope,target_missing_denominator,joint_gas_valid_missing_rows,hybrid_supported_missing,coverage_pct,rejected_negative_candidates,chosen_methods
+PM2.5,peer_IDW_gas4,RAMA 2023 availability only; not an accuracy estimate,177076,83656,32335,18.26052090627753,9,"{""gas4"": 2805, ""gas4_other_particle"": 197, ""idw_pm_direct_p2_k5"": 29333}"
+PM10,IDW_peer_gas4,RAMA 2023 availability only; not an accuracy estimate,161625,62607,41208,25.496055684454756,0,"{""gas4"": 3845, ""gas4_other_particle"": 2, ""idw_pm_direct_p2_k5"": 37361}"

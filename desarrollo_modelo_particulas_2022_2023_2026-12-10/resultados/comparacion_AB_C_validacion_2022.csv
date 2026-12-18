@@ -1,0 +1,7 @@
+﻿target,model_family_selected_by_2022_validation,feature_set,candidate_id,n,mae,rmse,r2,bias_estimate_minus_observed
+PM2.5,linear,A_gases,linear__A_gases,9714,5.9632646,7.3272746,0.30759542,3.7988488
+PM2.5,linear,B_time_space_station,linear__B_time_space_station,9714,6.4385378,8.4472134,0.079758258,0.5240818
+PM2.5,linear,C_gases_time_space_station,linear__C_gases_time_space_station,9714,4.7739308,6.2325784,0.49903141,0.99561337
+PM10,linear,A_gases,linear__A_gases,10186,14.409417,16.802046,-0.1937362,12.128569
+PM10,linear,B_time_space_station,linear__B_time_space_station,10186,11.696905,15.541921,-0.02139425,-1.4778923
+PM10,linear,C_gases_time_space_station,linear__C_gases_time_space_station,10186,10.296571,13.150983,0.26869177,-2.0635163

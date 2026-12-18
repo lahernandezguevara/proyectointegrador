@@ -1,0 +1,11 @@
+﻿target,candidate_id,role,model,feature_set,selected_by_2022_validation,n,mae,rmse,r2,bias_estimate_minus_observed,threshold_high_train_p90
+PM10,constant_train_median,training_only_reference,constant_train_median,baseline,False,9652,59.395151,66.30488,-4.0616789,-59.395151,73
+PM10,linear__A_gases,preselected_external_A_B_C_ablation,linear,A_gases,False,9652,40.078014,51.68858,-2.0760459,-37.652398,73
+PM10,linear__B_time_space_station,preselected_external_A_B_C_ablation,linear,B_time_space_station,False,9652,48.307147,56.558662,-2.6830012,-48.306429,73
+PM10,linear__C_gases_time_space_station,selected_by_2022_validation,linear,C_gases_time_space_station,True,9652,33.662079,44.96924,-1.3282773,-31.58941,73
+PM10,station_hour_train_median,training_only_reference,station_hour_train_median,baseline,False,9652,49.18017,57.632948,-2.8242412,-49.006424,73
+PM2.5,constant_train_median,training_only_reference,constant_train_median,baseline,False,7015,27.357234,30.938158,-3.585214,-27.357234,35
+PM2.5,linear__A_gases,preselected_external_A_B_C_ablation,linear,A_gases,False,7015,15.317687,21.515643,-1.2175803,-13.522873,35
+PM2.5,linear__B_time_space_station,preselected_external_A_B_C_ablation,linear,B_time_space_station,False,7015,24.452356,28.725243,-2.9527389,-24.452356,35
+PM2.5,linear__C_gases_time_space_station,selected_by_2022_validation,linear,C_gases_time_space_station,True,7015,15.320795,21.563747,-1.2275074,-13.867738,35
+PM2.5,station_hour_train_median,training_only_reference,station_hour_train_median,baseline,False,7015,22.533428,27.197434,-2.5434521,-22.533428,35

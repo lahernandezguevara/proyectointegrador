@@ -1,0 +1,88 @@
+{
+  "protocolo_id": "AirGeoMX-Multisitio-Local-v1.0",
+  "alternativas_k": [
+    3,
+    5
+  ],
+  "estaciones": [
+    "MER",
+    "PED",
+    "TLA",
+    "NEZ",
+    "CCA",
+    "IZT",
+    "MGH",
+    "CAM",
+    "FAC",
+    "UIZ",
+    "AJM",
+    "ACO",
+    "CHO",
+    "VIF",
+    "CUA",
+    "LPR"
+  ],
+  "objetivos": [
+    "MER",
+    "IZT",
+    "MGH",
+    "CAM",
+    "UIZ",
+    "CCA"
+  ],
+  "periodo": [
+    "2023-07-01",
+    "2023-07-07"
+  ],
+  "horas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "contaminante": "O3",
+  "unidad": "ppm",
+  "proyeccion": {
+    "radio_m": 6371008.8,
+    "origen_lat": 19.424722222222,
+    "origen_lon": -99.119722222222
+  },
+  "tolerancia_borde_m": 0.01,
+  "tolerancia_area_m2": 0.0001,
+  "tolerancia_empate_m": 1e-06,
+  "distancia_cero_m": 1e-06,
+  "k_exacto": true,
+  "ampliar_para_encerrar": false,
+  "radio_maximo_m": null,
+  "reloj_comun": "supuesto_no_verificado",
+  "hora00": "conservada_sin_desplazar",
+  "geometria": "envolvente_convexa_en_plano_equirectangular",
+  "modelos_futuros": [
+    "vecino_mas_cercano",
+    "IDW_p2"
+  ],
+  "idw_p": 2,
+  "seleccion_usa": "coordenadas_y_mascara_disponibilidad_donantes",
+  "referencia_usa": "solo_clasificacion_evaluable_y_futura_evaluacion",
+  "parametros_ajustados_por_errores": false
+}

@@ -1,0 +1,187 @@
+{
+  "source": "Frozen external 2023 RAMA complete-case rows; selected model fixed in 2022.",
+  "preselection_sha256": "27ec6d200db43283942a11c0318a1a21612f268e3102c1f2c8831055007a322e",
+  "prepared_2023_sha256": "42d9ee3048ea70c327421cffe67e000ab8663ca87bffba709876d87f235e6779",
+  "no_new_station_inference_claim": "Only listed station codes have a station-specific external evaluation record; other sites require further validation.",
+  "station_support_by_target": {
+    "PM2.5": [
+      {
+        "station_code": "AJM",
+        "station_id": "RAMA:AJM",
+        "complete_case_rows_2023": 4591
+      },
+      {
+        "station_code": "BJU",
+        "station_id": "RAMA:BJU",
+        "complete_case_rows_2023": 7004
+      },
+      {
+        "station_code": "CAM",
+        "station_id": "RAMA:CAM",
+        "complete_case_rows_2023": 5472
+      },
+      {
+        "station_code": "CCA",
+        "station_id": "RAMA:CCA",
+        "complete_case_rows_2023": 6416
+      },
+      {
+        "station_code": "FAR",
+        "station_id": "RAMA:FAR",
+        "complete_case_rows_2023": 5844
+      },
+      {
+        "station_code": "HGM",
+        "station_id": "RAMA:HGM",
+        "complete_case_rows_2023": 1773
+      },
+      {
+        "station_code": "MER",
+        "station_id": "RAMA:MER",
+        "complete_case_rows_2023": 6142
+      },
+      {
+        "station_code": "MON",
+        "station_id": "RAMA:MON",
+        "complete_case_rows_2023": 4421
+      },
+      {
+        "station_code": "NEZ",
+        "station_id": "RAMA:NEZ",
+        "complete_case_rows_2023": 7050
+      },
+      {
+        "station_code": "PED",
+        "station_id": "RAMA:PED",
+        "complete_case_rows_2023": 3937
+      },
+      {
+        "station_code": "SAC",
+        "station_id": "RAMA:SAC",
+        "complete_case_rows_2023": 2389
+      },
+      {
+        "station_code": "SAG",
+        "station_id": "RAMA:SAG",
+        "complete_case_rows_2023": 2274
+      },
+      {
+        "station_code": "TLA",
+        "station_id": "RAMA:TLA",
+        "complete_case_rows_2023": 5836
+      },
+      {
+        "station_code": "UAX",
+        "station_id": "RAMA:UAX",
+        "complete_case_rows_2023": 5317
+      },
+      {
+        "station_code": "UIZ",
+        "station_id": "RAMA:UIZ",
+        "complete_case_rows_2023": 4040
+      }
+    ],
+    "PM10": [
+      {
+        "station_code": "ACO",
+        "station_id": "RAMA:ACO",
+        "complete_case_rows_2023": 5674
+      },
+      {
+        "station_code": "AJM",
+        "station_id": "RAMA:AJM",
+        "complete_case_rows_2023": 4591
+      },
+      {
+        "station_code": "ATI",
+        "station_id": "RAMA:ATI",
+        "complete_case_rows_2023": 4059
+      },
+      {
+        "station_code": "BJU",
+        "station_id": "RAMA:BJU",
+        "complete_case_rows_2023": 7004
+      },
+      {
+        "station_code": "CAM",
+        "station_id": "RAMA:CAM",
+        "complete_case_rows_2023": 5472
+      },
+      {
+        "station_code": "CHO",
+        "station_id": "RAMA:CHO",
+        "complete_case_rows_2023": 4580
+      },
+      {
+        "station_code": "CUA",
+        "station_id": "RAMA:CUA",
+        "complete_case_rows_2023": 7007
+      },
+      {
+        "station_code": "CUT",
+        "station_id": "RAMA:CUT",
+        "complete_case_rows_2023": 4940
+      },
+      {
+        "station_code": "FAC",
+        "station_id": "RAMA:FAC",
+        "complete_case_rows_2023": 6309
+      },
+      {
+        "station_code": "HGM",
+        "station_id": "RAMA:HGM",
+        "complete_case_rows_2023": 1773
+      },
+      {
+        "station_code": "IZT",
+        "station_id": "RAMA:IZT",
+        "complete_case_rows_2023": 2983
+      },
+      {
+        "station_code": "MER",
+        "station_id": "RAMA:MER",
+        "complete_case_rows_2023": 6142
+      },
+      {
+        "station_code": "NEZ",
+        "station_id": "RAMA:NEZ",
+        "complete_case_rows_2023": 7157
+      },
+      {
+        "station_code": "PED",
+        "station_id": "RAMA:PED",
+        "complete_case_rows_2023": 3937
+      },
+      {
+        "station_code": "SAG",
+        "station_id": "RAMA:SAG",
+        "complete_case_rows_2023": 2274
+      },
+      {
+        "station_code": "TAH",
+        "station_id": "RAMA:TAH",
+        "complete_case_rows_2023": 2607
+      },
+      {
+        "station_code": "TLA",
+        "station_id": "RAMA:TLA",
+        "complete_case_rows_2023": 5836
+      },
+      {
+        "station_code": "TLI",
+        "station_id": "RAMA:TLI",
+        "complete_case_rows_2023": 1332
+      },
+      {
+        "station_code": "UIZ",
+        "station_id": "RAMA:UIZ",
+        "complete_case_rows_2023": 4040
+      },
+      {
+        "station_code": "VIF",
+        "station_id": "RAMA:VIF",
+        "complete_case_rows_2023": 5838
+      }
+    ]
+  }
+}

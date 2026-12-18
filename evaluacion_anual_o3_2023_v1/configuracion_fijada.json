@@ -1,0 +1,351 @@
+{
+  "id": "AirGeoMX-O3-2023-principal32-NN-IDWp2-v1",
+  "estado": "fijada_antes_de_predicciones_y_errores",
+  "periodo": "2023-01-01/2023-12-31",
+  "estaciones": [
+    {
+      "uid": "SINAICA:119:240",
+      "codigo": "ACO",
+      "red": "Valle de México",
+      "fuente": "SCICA_actual",
+      "latitud_ficha": "19.635555555556",
+      "longitud_ficha": "-98.911944444444"
+    },
+    {
+      "uid": "SINAICA:119:242",
+      "codigo": "AJM",
+      "red": "Valle de México",
+      "fuente": "SCICA_actual",
+      "latitud_ficha": "19.272222222222",
+      "longitud_ficha": "-99.207777777778"
+    },
+    {
+      "uid": "SINAICA:119:243",
+      "codigo": "ATI",
+      "red": "Valle de México",
+      "fuente": "SCICA_actual",
+      "latitud_ficha": "19.577222222222",
+      "longitud_ficha": "-99.254166666667"
+    },
+    {
+      "uid": "SINAICA:119:244",
+      "codigo": "CAM",
+      "red": "Valle de México",
+      "fuente": "SCICA_actual",
+      "latitud_ficha": "19.468611111111",
+      "longitud_ficha": "-99.17"
+    },
+    {
+      "uid": "SINAICA:119:245",
+      "codigo": "CCA",
+      "red": "Valle de México",
+      "fuente": "SINAICA_V",
+      "latitud_ficha": "19.326388888889",
+      "longitud_ficha": "-99.176111111111"
+    },
+    {
+      "uid": "SINAICA:119:246",
+      "codigo": "CHO",
+      "red": "Valle de México",
+      "fuente": "SCICA_actual",
+      "latitud_ficha": "19.267222222222",
+      "longitud_ficha": "-98.886111111111"
+    },
+    {
+      "uid": "SINAICA:119:248",
+      "codigo": "CUA",
+      "red": "Valle de México",
+      "fuente": "SCICA_actual",
+      "latitud_ficha": "19.365555555556",
+      "longitud_ficha": "-99.291944444444"
+    },
+    {
+      "uid": "SINAICA:119:250",
+      "codigo": "FAC",
+      "red": "Valle de México",
+      "fuente": "SCICA_actual",
+      "latitud_ficha": "19.4825",
+      "longitud_ficha": "-99.243611111111"
+    },
+    {
+      "uid": "SINAICA:119:251",
+      "codigo": "HGM",
+      "red": "Valle de México",
+      "fuente": "SCICA_actual",
+      "latitud_ficha": "19.411666666667",
+      "longitud_ficha": "-99.152222222222"
+    },
+    {
+      "uid": "SINAICA:119:252",
+      "codigo": "IZT",
+      "red": "Valle de México",
+      "fuente": "SINAICA_V",
+      "latitud_ficha": "19.384444444444",
+      "longitud_ficha": "-99.117777777778"
+    },
+    {
+      "uid": "SINAICA:119:253",
+      "codigo": "LPR",
+      "red": "Valle de México",
+      "fuente": "SCICA_actual",
+      "latitud_ficha": "19.535",
+      "longitud_ficha": "-99.117777777778"
+    },
+    {
+      "uid": "SINAICA:119:254",
+      "codigo": "LLA",
+      "red": "Valle de México",
+      "fuente": "SCICA_actual",
+      "latitud_ficha": "19.578888888889",
+      "longitud_ficha": "-99.039722222222"
+    },
+    {
+      "uid": "SINAICA:119:256",
+      "codigo": "MER",
+      "red": "Valle de México",
+      "fuente": "SINAICA_V",
+      "latitud_ficha": "19.424722222222",
+      "longitud_ficha": "-99.119722222222"
+    },
+    {
+      "uid": "SINAICA:119:258",
+      "codigo": "NEZ",
+      "red": "Valle de México",
+      "fuente": "SINAICA_V",
+      "latitud_ficha": "19.393888888889",
+      "longitud_ficha": "-99.028333333333"
+    },
+    {
+      "uid": "SINAICA:119:259",
+      "codigo": "PED",
+      "red": "Valle de México",
+      "fuente": "SCICA_actual",
+      "latitud_ficha": "19.325277777778",
+      "longitud_ficha": "-99.204166666667"
+    },
+    {
+      "uid": "SINAICA:119:260",
+      "codigo": "SAG",
+      "red": "Valle de México",
+      "fuente": "SCICA_actual",
+      "latitud_ficha": "19.533055555556",
+      "longitud_ficha": "-99.030555555556"
+    },
+    {
+      "uid": "SINAICA:119:263",
+      "codigo": "MGH",
+      "red": "Valle de México",
+      "fuente": "SINAICA_V",
+      "latitud_ficha": "19.404",
+      "longitud_ficha": "-99.202722222222"
+    },
+    {
+      "uid": "SINAICA:119:265",
+      "codigo": "TAH",
+      "red": "Valle de México",
+      "fuente": "SCICA_actual",
+      "latitud_ficha": "19.246666666667",
+      "longitud_ficha": "-99.010833333333"
+    },
+    {
+      "uid": "SINAICA:119:266",
+      "codigo": "TLA",
+      "red": "Valle de México",
+      "fuente": "SCICA_actual",
+      "latitud_ficha": "19.529166666667",
+      "longitud_ficha": "-99.204722222222"
+    },
+    {
+      "uid": "SINAICA:119:267",
+      "codigo": "TLI",
+      "red": "Valle de México",
+      "fuente": "SCICA_actual",
+      "latitud_ficha": "19.602777777778",
+      "longitud_ficha": "-99.177222222222"
+    },
+    {
+      "uid": "SINAICA:119:268",
+      "codigo": "UIZ",
+      "red": "Valle de México",
+      "fuente": "SCICA_actual",
+      "latitud_ficha": "19.360833333333",
+      "longitud_ficha": "-99.073888888889"
+    },
+    {
+      "uid": "SINAICA:119:270",
+      "codigo": "VIF",
+      "red": "Valle de México",
+      "fuente": "SCICA_actual",
+      "latitud_ficha": "19.6575",
+      "longitud_ficha": "-99.096666666667"
+    },
+    {
+      "uid": "SINAICA:119:271",
+      "codigo": "XAL",
+      "red": "Valle de México",
+      "fuente": "SCICA_actual",
+      "latitud_ficha": "19.526111111111",
+      "longitud_ficha": "-99.0825"
+    },
+    {
+      "uid": "SINAICA:119:302",
+      "codigo": "GAM",
+      "red": "Valle de México",
+      "fuente": "SCICA_actual",
+      "latitud_ficha": "19.482777777778",
+      "longitud_ficha": "-99.094722222222"
+    },
+    {
+      "uid": "SINAICA:119:432",
+      "codigo": "SAC",
+      "red": "Valle de México",
+      "fuente": "SCICA_actual",
+      "latitud_ficha": "19.34561",
+      "longitud_ficha": "-99.009380833333"
+    },
+    {
+      "uid": "SINAICA:58:442",
+      "codigo": "UTTT",
+      "red": "Tula",
+      "fuente": "SCICA_actual",
+      "latitud_ficha": "20.008503055556",
+      "longitud_ficha": "-99.343765833333"
+    },
+    {
+      "uid": "SINAICA:52:83",
+      "codigo": "ATO",
+      "red": "Atotonilco",
+      "fuente": "SINAICA_V",
+      "latitud_ficha": "20.006666666667",
+      "longitud_ficha": "-99.218888888889"
+    },
+    {
+      "uid": "SINAICA:56:87",
+      "codigo": "TPJ",
+      "red": "Tepeji",
+      "fuente": "SCICA_actual",
+      "latitud_ficha": "19.904972222222",
+      "longitud_ficha": "-99.341583333333"
+    },
+    {
+      "uid": "SINAICA:60:96",
+      "codigo": "TIZ",
+      "red": "Tizayuca",
+      "fuente": "SCICA_actual",
+      "latitud_ficha": "19.840583333333",
+      "longitud_ficha": "-98.981333333333"
+    },
+    {
+      "uid": "SINAICA:119:257",
+      "codigo": "MON",
+      "red": "Valle de México",
+      "fuente": "SCICA_actual",
+      "latitud_ficha": "19.460416666667",
+      "longitud_ficha": "-98.902861111111"
+    },
+    {
+      "uid": "SINAICA:119:301",
+      "codigo": "INN",
+      "red": "Valle de México",
+      "fuente": "SCICA_actual",
+      "latitud_ficha": "19.292222222222",
+      "longitud_ficha": "-99.380555555556"
+    },
+    {
+      "uid": "SINAICA:119:241",
+      "codigo": "AJU",
+      "red": "Valle de México",
+      "fuente": "SCICA_actual",
+      "latitud_ficha": "19.154286111111",
+      "longitud_ficha": "-99.162777777778"
+    }
+  ],
+  "objetivos_uid": [
+    "SINAICA:119:240",
+    "SINAICA:119:242",
+    "SINAICA:119:243",
+    "SINAICA:119:244",
+    "SINAICA:119:245",
+    "SINAICA:119:246",
+    "SINAICA:119:248",
+    "SINAICA:119:250",
+    "SINAICA:119:251",
+    "SINAICA:119:252",
+    "SINAICA:119:253",
+    "SINAICA:119:254",
+    "SINAICA:119:256",
+    "SINAICA:119:258",
+    "SINAICA:119:259",
+    "SINAICA:119:260",
+    "SINAICA:119:263",
+    "SINAICA:119:265",
+    "SINAICA:119:266",
+    "SINAICA:119:267",
+    "SINAICA:119:268",
+    "SINAICA:119:270",
+    "SINAICA:119:271",
+    "SINAICA:119:302",
+    "SINAICA:119:432",
+    "SINAICA:58:442",
+    "SINAICA:52:83",
+    "SINAICA:56:87",
+    "SINAICA:60:96",
+    "SINAICA:119:257",
+    "SINAICA:119:301",
+    "SINAICA:119:241"
+  ],
+  "k": 5,
+  "p": 2,
+  "modelos": [
+    "NN",
+    "IDW_p2"
+  ],
+  "parametros_ajustados_segun_errores": false,
+  "seleccion": "excluir objetivo por UID antes de disponibilidad y orden; cinco donantes numericos finitos mas cercanos; misma emision para ambos modelos",
+  "soporte": "interior estricto de envolvente convexa; no ampliar vecindario; sin radio maximo",
+  "referencia": "consultar disponibilidad despues de fijar seleccion y emision; magnitud solo para error",
+  "distancias_y_empates": "plano equirectangular, distancia completa; empate anclado al minimo restante <=1e-6 m y codigo ascendente; cero <=1e-6 m",
+  "tolerancias": {
+    "borde_m": 0.01,
+    "area_m2": 0.0001,
+    "empate_m": 1e-06,
+    "cero_m": 1e-06
+  },
+  "temporal": {
+    "clave": [
+      "fecha_publicada",
+      "hora_publicada"
+    ],
+    "hora_00": "incluida_sin_desplazar",
+    "reloj_comun": "supuesto_no_verificado",
+    "utc": "sin_conversion",
+    "comparaciones_entre_redes": "condicionadas_a_igualdad_de_intervalo_fisico_y_huso; no_verificados"
+  },
+  "unidad": "ppm",
+  "error": "prediccion menos observacion",
+  "antecedente_inspeccionado": "2023-07-01/2023-07-14; mostrar separado de 2023-01-01/2023-06-30 y 2023-07-15/2023-12-31",
+  "agregacion": "media de metricas por estacion evaluable con peso igual; pooled por observacion separado",
+  "reserva": "configuracion desarrollada usando parte de julio; anual no completamente independiente",
+  "sha256_insumos": {
+    "base": "a364a249735edb847d0c23a98d6002d6f667c8c1e7d3ed7d9fd680efbab5e2cd",
+    "decisiones": "f44606308192f9ccaa437c23d15bd68beb711abf4e91c65dcbb4b6b00c78d0a6",
+    "red": "848c3b9b40f9c65f1d4a86a04b1d12066c334062c6d6c2f69add4e42d4d557a8",
+    "reglas": "1db6eaa273852d483d93f64c014fdb5ab65ecc4914a57f3dca668b8f3c8b9737"
+  },
+  "reglas_sha256": "1db6eaa273852d483d93f64c014fdb5ab65ecc4914a57f3dca668b8f3c8b9737",
+  "codigo": {
+    "evaluador": {
+      "ruta": "evaluacion_anual_o3_2023_v1/evaluar.py",
+      "sha256": "fca67cc59b72b3cf2c21434bee9a1b4957f2a73072340ebeda7a0e590d711974"
+    },
+    "modelo_comprobado": {
+      "ruta": "AirGeoMX_Multisitio_Local_Ejecucion_v1/modelos.py",
+      "sha256": "e2766ef196cb616072a32bcf1fbba7898b1de4f16c30467a314fa92e489bd55c"
+    },
+    "geometria_comprobada": {
+      "ruta": "AirGeoMX_Multisitio_Local_Ejecucion_v1/protocolo/reproducir_geometria.py",
+      "sha256": "e6eece22fff509d9c5a7f8db5d0a40175befab06fb44b449c14be4571894e160"
+    }
+  },
+  "firma_sha256": "1524e7cf088fced9b0e029051594e13fb21ea435e0816cc845d11c0789b8f8fb"
+}

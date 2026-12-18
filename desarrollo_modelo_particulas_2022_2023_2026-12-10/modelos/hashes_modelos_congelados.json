@@ -1,0 +1,14 @@
+{
+  "frozen_preselection_sha256": "27ec6d200db43283942a11c0318a1a21612f268e3102c1f2c8831055007a322e",
+  "artifacts_sha256": {
+    "modelo_seleccionado_PM25_2022_2023.joblib": "f0c9caf5f7f7073c873aad51c5434d3c483dbe3864a9d4511adb9a3797608bd1",
+    "ablacion_PM25_linear_A_gases.joblib": "868946798fb519c9c4d772e40f403a873aac4a5d6d3cb00b29b541ebbc382192",
+    "ablacion_PM25_linear_B_time_space_station.joblib": "d00b41b5adc5364823f636e51734d230a9483725bcd561a7ec001ed4600a67cb",
+    "ablacion_PM25_linear_C_gases_time_space_station.joblib": "ed819c8eccb3292da481546f50a4ae22f6b0d51402f7e87f87f7ad6985e284e8",
+    "modelo_seleccionado_PM10_2022_2023.joblib": "091d947a48088cfe7d43fff410a31f05f6cd248523019cb8cc2f557f844928f6",
+    "ablacion_PM10_linear_A_gases.joblib": "0ff6ba1aa06cdb7bf70038d7b049601c82bde6f5f1a493958e67fd4743f083bb",
+    "ablacion_PM10_linear_B_time_space_station.joblib": "ac534c7f3712668fe28c124ddb4be2929a3cca4041483592b35c3db3026131e3",
+    "ablacion_PM10_linear_C_gases_time_space_station.joblib": "61b5e7278352a2e665ea9ec78d0ee24c480b7f923f1a45fec6026b7672978df8"
+  },
+  "note": "All artifacts were fit using only RAMA 2022 train+validation; external 2023 metrics were not computed by this script."
+}

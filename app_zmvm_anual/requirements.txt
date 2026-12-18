@@ -1,0 +1,7 @@
+# Python 3.11.9; versions match the frozen particulate-model environment.
+numpy==2.4.6
+pandas==3.1.2
+scikit-learn==1.9.1
+joblib==1.6.0
+scipy==1.17.1
+threadpoolctl==3.8.0

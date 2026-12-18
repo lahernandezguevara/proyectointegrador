@@ -1,0 +1,326 @@
+{
+  "configuracion_sha256": "1524e7cf088fced9b0e029051594e13fb21ea435e0816cc845d11c0789b8f8fb",
+  "filas": 280320,
+  "unidad": "ppm",
+  "anual": {
+    "NN": {
+      "peso_igual_estacion": {
+        "integrantes_uid": [
+          "SINAICA:119:242",
+          "SINAICA:119:244",
+          "SINAICA:119:245",
+          "SINAICA:119:248",
+          "SINAICA:119:250",
+          "SINAICA:119:251",
+          "SINAICA:119:252",
+          "SINAICA:119:253",
+          "SINAICA:119:254",
+          "SINAICA:119:256",
+          "SINAICA:119:258",
+          "SINAICA:119:259",
+          "SINAICA:119:260",
+          "SINAICA:119:263",
+          "SINAICA:119:265",
+          "SINAICA:119:266",
+          "SINAICA:119:267",
+          "SINAICA:119:268",
+          "SINAICA:119:270",
+          "SINAICA:119:271",
+          "SINAICA:119:302",
+          "SINAICA:119:432",
+          "SINAICA:119:257"
+        ],
+        "estaciones_sin_evaluacion_uid": [
+          "SINAICA:119:240",
+          "SINAICA:119:243",
+          "SINAICA:119:246",
+          "SINAICA:58:442",
+          "SINAICA:52:83",
+          "SINAICA:56:87",
+          "SINAICA:60:96",
+          "SINAICA:119:301",
+          "SINAICA:119:241"
+        ],
+        "estaciones_evaluables": 23,
+        "metricas": {
+          "MAE_ppm": 0.0066220270828042035,
+          "RMSE_ppm": 0.009186926641479078,
+          "sesgo_ppm": -0.0010166270237912962
+        }
+      },
+      "agrupado_por_observaciones": {
+        "n": 89711,
+        "MAE_ppm": 0.006460233416191994,
+        "RMSE_ppm": 0.009359211093613252,
+        "sesgo_ppm": -0.000553978887761813
+      }
+    },
+    "IDW_p2": {
+      "peso_igual_estacion": {
+        "integrantes_uid": [
+          "SINAICA:119:242",
+          "SINAICA:119:244",
+          "SINAICA:119:245",
+          "SINAICA:119:248",
+          "SINAICA:119:250",
+          "SINAICA:119:251",
+          "SINAICA:119:252",
+          "SINAICA:119:253",
+          "SINAICA:119:254",
+          "SINAICA:119:256",
+          "SINAICA:119:258",
+          "SINAICA:119:259",
+          "SINAICA:119:260",
+          "SINAICA:119:263",
+          "SINAICA:119:265",
+          "SINAICA:119:266",
+          "SINAICA:119:267",
+          "SINAICA:119:268",
+          "SINAICA:119:270",
+          "SINAICA:119:271",
+          "SINAICA:119:302",
+          "SINAICA:119:432",
+          "SINAICA:119:257"
+        ],
+        "estaciones_sin_evaluacion_uid": [
+          "SINAICA:119:240",
+          "SINAICA:119:243",
+          "SINAICA:119:246",
+          "SINAICA:58:442",
+          "SINAICA:52:83",
+          "SINAICA:56:87",
+          "SINAICA:60:96",
+          "SINAICA:119:301",
+          "SINAICA:119:241"
+        ],
+        "estaciones_evaluables": 23,
+        "metricas": {
+          "MAE_ppm": 0.005315837192410176,
+          "RMSE_ppm": 0.0072270913546833015,
+          "sesgo_ppm": -0.0010858787226863064
+        }
+      },
+      "agrupado_por_observaciones": {
+        "n": 89711,
+        "MAE_ppm": 0.005246882733070538,
+        "RMSE_ppm": 0.007587911444632147,
+        "sesgo_ppm": -0.00040921606569914345
+      }
+    }
+  },
+  "periodos": {
+    "julio_inspeccionado": {
+      "NN": {
+        "peso_igual_estacion": {
+          "integrantes_uid": [
+            "SINAICA:119:242",
+            "SINAICA:119:244",
+            "SINAICA:119:245",
+            "SINAICA:119:252",
+            "SINAICA:119:253",
+            "SINAICA:119:254",
+            "SINAICA:119:256",
+            "SINAICA:119:258",
+            "SINAICA:119:259",
+            "SINAICA:119:263",
+            "SINAICA:119:270",
+            "SINAICA:119:271",
+            "SINAICA:119:257"
+          ],
+          "estaciones_sin_evaluacion_uid": [
+            "SINAICA:119:240",
+            "SINAICA:119:243",
+            "SINAICA:119:246",
+            "SINAICA:119:248",
+            "SINAICA:119:250",
+            "SINAICA:119:251",
+            "SINAICA:119:260",
+            "SINAICA:119:265",
+            "SINAICA:119:266",
+            "SINAICA:119:267",
+            "SINAICA:119:268",
+            "SINAICA:119:302",
+            "SINAICA:119:432",
+            "SINAICA:58:442",
+            "SINAICA:52:83",
+            "SINAICA:56:87",
+            "SINAICA:60:96",
+            "SINAICA:119:301",
+            "SINAICA:119:241"
+          ],
+          "estaciones_evaluables": 13,
+          "metricas": {
+            "MAE_ppm": 0.005510980233831855,
+            "RMSE_ppm": 0.007257169591702819,
+            "sesgo_ppm": -0.00168172718317669
+          }
+        },
+        "agrupado_por_observaciones": {
+          "n": 3109,
+          "MAE_ppm": 0.005083628176262464,
+          "RMSE_ppm": 0.006975558118505716,
+          "sesgo_ppm": -0.0009961402380186555
+        }
+      },
+      "IDW_p2": {
+        "peso_igual_estacion": {
+          "integrantes_uid": [
+            "SINAICA:119:242",
+            "SINAICA:119:244",
+            "SINAICA:119:245",
+            "SINAICA:119:252",
+            "SINAICA:119:253",
+            "SINAICA:119:254",
+            "SINAICA:119:256",
+            "SINAICA:119:258",
+            "SINAICA:119:259",
+            "SINAICA:119:263",
+            "SINAICA:119:270",
+            "SINAICA:119:271",
+            "SINAICA:119:257"
+          ],
+          "estaciones_sin_evaluacion_uid": [
+            "SINAICA:119:240",
+            "SINAICA:119:243",
+            "SINAICA:119:246",
+            "SINAICA:119:248",
+            "SINAICA:119:250",
+            "SINAICA:119:251",
+            "SINAICA:119:260",
+            "SINAICA:119:265",
+            "SINAICA:119:266",
+            "SINAICA:119:267",
+            "SINAICA:119:268",
+            "SINAICA:119:302",
+            "SINAICA:119:432",
+            "SINAICA:58:442",
+            "SINAICA:52:83",
+            "SINAICA:56:87",
+            "SINAICA:60:96",
+            "SINAICA:119:301",
+            "SINAICA:119:241"
+          ],
+          "estaciones_evaluables": 13,
+          "metricas": {
+            "MAE_ppm": 0.004650678400268322,
+            "RMSE_ppm": 0.006121042518040409,
+            "sesgo_ppm": -0.0007005824977319729
+          }
+        },
+        "agrupado_por_observaciones": {
+          "n": 3109,
+          "MAE_ppm": 0.00446584562444988,
+          "RMSE_ppm": 0.006110561675295145,
+          "sesgo_ppm": 3.29614273875889e-05
+        }
+      }
+    },
+    "resto_ano": {
+      "NN": {
+        "peso_igual_estacion": {
+          "integrantes_uid": [
+            "SINAICA:119:242",
+            "SINAICA:119:244",
+            "SINAICA:119:245",
+            "SINAICA:119:248",
+            "SINAICA:119:250",
+            "SINAICA:119:251",
+            "SINAICA:119:252",
+            "SINAICA:119:253",
+            "SINAICA:119:254",
+            "SINAICA:119:256",
+            "SINAICA:119:258",
+            "SINAICA:119:259",
+            "SINAICA:119:260",
+            "SINAICA:119:263",
+            "SINAICA:119:265",
+            "SINAICA:119:266",
+            "SINAICA:119:267",
+            "SINAICA:119:268",
+            "SINAICA:119:270",
+            "SINAICA:119:271",
+            "SINAICA:119:302",
+            "SINAICA:119:432",
+            "SINAICA:119:257"
+          ],
+          "estaciones_sin_evaluacion_uid": [
+            "SINAICA:119:240",
+            "SINAICA:119:243",
+            "SINAICA:119:246",
+            "SINAICA:58:442",
+            "SINAICA:52:83",
+            "SINAICA:56:87",
+            "SINAICA:60:96",
+            "SINAICA:119:301",
+            "SINAICA:119:241"
+          ],
+          "estaciones_evaluables": 23,
+          "metricas": {
+            "MAE_ppm": 0.006633885436136533,
+            "RMSE_ppm": 0.009218192110981025,
+            "sesgo_ppm": -0.0009484291668764484
+          }
+        },
+        "agrupado_por_observaciones": {
+          "n": 86602,
+          "MAE_ppm": 0.006509653356735411,
+          "RMSE_ppm": 0.009433591283900002,
+          "sesgo_ppm": -0.0005381053555345142
+        }
+      },
+      "IDW_p2": {
+        "peso_igual_estacion": {
+          "integrantes_uid": [
+            "SINAICA:119:242",
+            "SINAICA:119:244",
+            "SINAICA:119:245",
+            "SINAICA:119:248",
+            "SINAICA:119:250",
+            "SINAICA:119:251",
+            "SINAICA:119:252",
+            "SINAICA:119:253",
+            "SINAICA:119:254",
+            "SINAICA:119:256",
+            "SINAICA:119:258",
+            "SINAICA:119:259",
+            "SINAICA:119:260",
+            "SINAICA:119:263",
+            "SINAICA:119:265",
+            "SINAICA:119:266",
+            "SINAICA:119:267",
+            "SINAICA:119:268",
+            "SINAICA:119:270",
+            "SINAICA:119:271",
+            "SINAICA:119:302",
+            "SINAICA:119:432",
+            "SINAICA:119:257"
+          ],
+          "estaciones_sin_evaluacion_uid": [
+            "SINAICA:119:240",
+            "SINAICA:119:243",
+            "SINAICA:119:246",
+            "SINAICA:58:442",
+            "SINAICA:52:83",
+            "SINAICA:56:87",
+            "SINAICA:60:96",
+            "SINAICA:119:301",
+            "SINAICA:119:241"
+          ],
+          "estaciones_evaluables": 23,
+          "metricas": {
+            "MAE_ppm": 0.005344710336979152,
+            "RMSE_ppm": 0.007264909545614122,
+            "sesgo_ppm": -0.0010830065434498466
+          }
+        },
+        "agrupado_por_observaciones": {
+          "n": 86602,
+          "MAE_ppm": 0.005274921858849407,
+          "RMSE_ppm": 0.007635634963135067,
+          "sesgo_ppm": -0.00042509017745183565
+        }
+      }
+    }
+  },
+  "nota": "julio 1-14 antecedente inspeccionado; resto del año separado; año completo no independiente"
+}

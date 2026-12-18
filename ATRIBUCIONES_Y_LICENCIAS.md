@@ -1,0 +1,9 @@
+# Atribuciones y licencias de los activos
+
+- **RAMA 2023, SEDEMA/SIMAT, Gobierno de la Ciudad de México.** Los registros publicados en el Portal de Datos Abiertos de la CDMX están bajo CC BY 4.0-ESP. Este paquete contiene una tabla preparada y una base derivada para consulta; atribución: Secretaría del Medio Ambiente de la Ciudad de México, SIMAT, Red Automática de Monitoreo Atmosférico (RAMA), 2023. Fuentes: https://www.datos.cdmx.gob.mx/es/dataset/red-automatica-de-monitoreo-atmosferico y https://aire.cdmx.gob.mx/descargas/Opendata/Bases_publicas/RAMA/23RAMA.zip.
+- **Muestras SINAICA/INECC.** El conjunto de concentraciones validadas por entidad federativa del INECC está publicado en datos.gob.mx bajo Creative Commons Attribution 4.0. Se incluyen únicamente muestras auxiliares conservadas de 1–7 de julio de 2023. Atribución: Instituto Nacional de Ecología y Cambio Climático (INECC), Sistema Nacional de Información de la Calidad del Aire (SINAICA); https://sinaica.inecc.gob.mx/data.php?tipo=V y https://www.datos.gob.mx/dataset/concentraciones_validadas_calidad_aire_entidad_federativa.
+- **Geometría.** Fuente: INEGI, `ZMVM_84_INEGI_2025.geojson`. Se aplican los Términos de Libre Uso de la Información del INEGI, que permiten copia, difusión, adaptación y redistribución con atribución: https://www.inegi.org.mx/contenidos/inegi/doc/terminos_info.pdf.
+- **Aplicación y modelos.** El código y los artefactos de modelado son parte del proyecto AirGeoMX. El paquete no representa aval de SEDEMA, INECC o INEGI.
+- **Dependencias Python.** No se redistribuyen dentro del ZIP. Se instalan desde PyPI conforme a las licencias individuales de los paquetes indicados en `app_zmvm_anual/requirements.txt`.
+
+Indique las modificaciones técnicas y conserve estas atribuciones si redistribuye el paquete.
